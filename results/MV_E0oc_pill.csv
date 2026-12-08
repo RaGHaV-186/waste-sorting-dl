@@ -1,0 +1,2 @@
+exp,category,auroc,aupr,recall_at_thr,false_alarm_test,threshold,ms_per_image
+MV_E0oc,pill,0.8726132024004365,0.9760839485298298,0.574468085106383,0.0,47.8862247467041,3.1868364472216406

@@ -1,0 +1,2 @@
+exp,category,auroc,aupr,recall_at_thr,false_alarm_test,threshold,ms_per_image,stopped_epoch
+E5,cashew,0.995,0.9714993608394114,1.0,0.1,0.022881074,2.7813040965702385,12

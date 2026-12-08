@@ -1,0 +1,2 @@
+exp,category,auroc,aupr,recall_at_thr,false_alarm_test,threshold,ms_per_image
+MV_E0oc,hazelnut,0.8089285714285714,0.8440494152071938,0.24285714285714285,0.05,39.25420265197753,3.110011110305417

@@ -1,0 +1,2 @@
+exp,category,auroc,aupr,recall_at_thr,false_alarm_test,threshold,ms_per_image,pixel_auroc,bank_patches
+E6,pipe_fryum,0.974125,0.9077217871015024,0.925,0.075,1.4294915676116942,14.292134071437351,0.9967124414236509,19986

@@ -1,0 +1,2 @@
+exp,accuracy,macro_f1,val_accuracy,ms_per_image,stopped_epoch,recall_Cardboard,recall_Food Organics,recall_Glass,recall_Metal,recall_Miscellaneous Trash,recall_Paper,recall_Plastic,recall_Textile Trash,recall_Vegetation
+T3_SimpleCNN_augmented,0.7180925666199158,0.7180648074645828,0.7138849929873773,0.9817124105747302,30,0.6811594202898551,0.8548387096774194,0.8571428571428571,0.7058823529411765,0.5135135135135135,0.6266666666666667,0.7463768115942029,0.6041666666666666,0.8769230769230769

@@ -1,0 +1,601 @@
+image,split,y,defect,score
+fryum/Data/Images/Normal/376.JPG,fit,0,normal,0.02316956
+fryum/Data/Images/Normal/179.JPG,fit,0,normal,0.000441487
+fryum/Data/Images/Normal/354.JPG,fit,0,normal,0.00026802195
+fryum/Data/Images/Normal/385.JPG,fit,0,normal,0.020477312
+fryum/Data/Images/Normal/173.JPG,fit,0,normal,0.00094478246
+fryum/Data/Images/Normal/405.JPG,fit,0,normal,0.008736894
+fryum/Data/Images/Normal/355.JPG,fit,0,normal,0.00074453396
+fryum/Data/Images/Normal/038.JPG,fit,0,normal,0.032892015
+fryum/Data/Images/Normal/174.JPG,fit,0,normal,0.024851864
+fryum/Data/Images/Normal/378.JPG,fit,0,normal,0.00037919616
+fryum/Data/Images/Normal/482.JPG,fit,0,normal,0.10666974
+fryum/Data/Images/Normal/251.JPG,fit,0,normal,0.00014355413
+fryum/Data/Images/Normal/434.JPG,fit,0,normal,0.0016272322
+fryum/Data/Images/Normal/111.JPG,val,0,normal,0.3763047
+fryum/Data/Images/Normal/080.JPG,fit,0,normal,0.026654774
+fryum/Data/Images/Normal/063.JPG,fit,0,normal,0.022386244
+fryum/Data/Images/Normal/208.JPG,fit,0,normal,0.0018118522
+fryum/Data/Images/Normal/167.JPG,fit,0,normal,0.000648563
+fryum/Data/Images/Normal/393.JPG,fit,0,normal,0.002025262
+fryum/Data/Images/Normal/071.JPG,fit,0,normal,0.00049423444
+fryum/Data/Images/Normal/047.JPG,val,0,normal,0.027689263
+fryum/Data/Images/Normal/227.JPG,val,0,normal,0.003831093
+fryum/Data/Images/Normal/166.JPG,fit,0,normal,0.0007364766
+fryum/Data/Images/Normal/243.JPG,fit,0,normal,0.004125361
+fryum/Data/Images/Normal/487.JPG,fit,0,normal,0.40739095
+fryum/Data/Images/Normal/078.JPG,fit,0,normal,0.054278366
+fryum/Data/Images/Normal/123.JPG,fit,0,normal,0.0011619123
+fryum/Data/Images/Normal/335.JPG,fit,0,normal,0.06320903
+fryum/Data/Images/Normal/421.JPG,fit,0,normal,0.0005830556
+fryum/Data/Images/Normal/098.JPG,fit,0,normal,0.0011465258
+fryum/Data/Images/Normal/409.JPG,fit,0,normal,0.0032248835
+fryum/Data/Images/Normal/226.JPG,fit,0,normal,0.0011679033
+fryum/Data/Images/Normal/350.JPG,fit,0,normal,0.00059397216
+fryum/Data/Images/Normal/407.JPG,fit,0,normal,0.00015174379
+fryum/Data/Images/Normal/323.JPG,val,0,normal,7.910839e-05
+fryum/Data/Images/Normal/062.JPG,fit,0,normal,0.017674796
+fryum/Data/Images/Normal/184.JPG,fit,0,normal,6.346243e-05
+fryum/Data/Images/Normal/165.JPG,fit,0,normal,0.001056868
+fryum/Data/Images/Normal/200.JPG,fit,0,normal,0.00037541063
+fryum/Data/Images/Normal/067.JPG,fit,0,normal,0.012210121
+fryum/Data/Images/Normal/158.JPG,fit,0,normal,0.00032213784
+fryum/Data/Images/Normal/368.JPG,fit,0,normal,0.00076478557
+fryum/Data/Images/Normal/135.JPG,fit,0,normal,1.6514185e-06
+fryum/Data/Images/Normal/267.JPG,fit,0,normal,0.0010971527
+fryum/Data/Images/Normal/358.JPG,fit,0,normal,0.0037753184
+fryum/Data/Images/Normal/089.JPG,fit,0,normal,0.0008115283
+fryum/Data/Images/Normal/059.JPG,fit,0,normal,0.013864071
+fryum/Data/Images/Normal/432.JPG,fit,0,normal,0.036576472
+fryum/Data/Images/Normal/214.JPG,val,0,normal,0.0012035329
+fryum/Data/Images/Normal/488.JPG,val,0,normal,0.004173523
+fryum/Data/Images/Normal/455.JPG,val,0,normal,0.0037538386
+fryum/Data/Images/Normal/121.JPG,fit,0,normal,0.00024319714
+fryum/Data/Images/Normal/077.JPG,val,0,normal,0.28145176
+fryum/Data/Images/Normal/336.JPG,fit,0,normal,0.0010181264
+fryum/Data/Images/Normal/326.JPG,val,0,normal,0.00024419973
+fryum/Data/Images/Normal/315.JPG,fit,0,normal,0.00030841684
+fryum/Data/Images/Normal/041.JPG,fit,0,normal,0.20088547
+fryum/Data/Images/Normal/073.JPG,fit,0,normal,0.003664941
+fryum/Data/Images/Normal/396.JPG,val,0,normal,0.00082171307
+fryum/Data/Images/Normal/239.JPG,fit,0,normal,0.015472515
+fryum/Data/Images/Normal/320.JPG,fit,0,normal,0.0008499855
+fryum/Data/Images/Normal/408.JPG,fit,0,normal,0.0053485828
+fryum/Data/Images/Normal/238.JPG,fit,0,normal,0.0001775373
+fryum/Data/Images/Normal/431.JPG,fit,0,normal,0.013521438
+fryum/Data/Images/Normal/330.JPG,fit,0,normal,0.00089662784
+fryum/Data/Images/Normal/031.JPG,fit,0,normal,0.0009070029
+fryum/Data/Images/Normal/497.JPG,fit,0,normal,0.015577409
+fryum/Data/Images/Normal/039.JPG,fit,0,normal,0.0023299172
+fryum/Data/Images/Normal/192.JPG,fit,0,normal,0.00014652486
+fryum/Data/Images/Normal/463.JPG,fit,0,normal,0.0022715523
+fryum/Data/Images/Normal/128.JPG,fit,0,normal,0.00053154334
+fryum/Data/Images/Normal/292.JPG,val,0,normal,0.00039279874
+fryum/Data/Images/Normal/045.JPG,fit,0,normal,0.0016544941
+fryum/Data/Images/Normal/161.JPG,fit,0,normal,0.00024007451
+fryum/Data/Images/Normal/321.JPG,fit,0,normal,0.00018650884
+fryum/Data/Images/Normal/133.JPG,fit,0,normal,0.0008893162
+fryum/Data/Images/Normal/443.JPG,fit,0,normal,0.0012572943
+fryum/Data/Images/Normal/458.JPG,fit,0,normal,0.00018937491
+fryum/Data/Images/Normal/342.JPG,fit,0,normal,0.0007218891
+fryum/Data/Images/Normal/185.JPG,fit,0,normal,0.00015448501
+fryum/Data/Images/Normal/084.JPG,val,0,normal,0.007273667
+fryum/Data/Images/Normal/160.JPG,fit,0,normal,0.00014549015
+fryum/Data/Images/Normal/329.JPG,fit,0,normal,0.008625772
+fryum/Data/Images/Normal/288.JPG,fit,0,normal,0.0002365202
+fryum/Data/Images/Normal/268.JPG,fit,0,normal,0.00011080172
+fryum/Data/Images/Normal/050.JPG,fit,0,normal,0.014913597
+fryum/Data/Images/Normal/349.JPG,fit,0,normal,0.0006063314
+fryum/Data/Images/Normal/297.JPG,val,0,normal,0.0011390373
+fryum/Data/Images/Normal/472.JPG,val,0,normal,0.065957986
+fryum/Data/Images/Normal/374.JPG,fit,0,normal,0.0042899917
+fryum/Data/Images/Normal/473.JPG,fit,0,normal,0.0006031986
+fryum/Data/Images/Normal/168.JPG,val,0,normal,0.0007333128
+fryum/Data/Images/Normal/122.JPG,fit,0,normal,0.56627893
+fryum/Data/Images/Normal/383.JPG,fit,0,normal,0.0011424494
+fryum/Data/Images/Normal/352.JPG,fit,0,normal,0.07490083
+fryum/Data/Images/Normal/415.JPG,fit,0,normal,0.0031452766
+fryum/Data/Images/Normal/290.JPG,fit,0,normal,4.2573593e-05
+fryum/Data/Images/Normal/198.JPG,fit,0,normal,0.000116004034
+fryum/Data/Images/Normal/425.JPG,fit,0,normal,0.001981251
+fryum/Data/Images/Normal/091.JPG,val,0,normal,0.001074451
+fryum/Data/Images/Normal/379.JPG,fit,0,normal,0.027424015
+fryum/Data/Images/Normal/134.JPG,fit,0,normal,0.0027501972
+fryum/Data/Images/Normal/149.JPG,val,0,normal,6.548967e-05
+fryum/Data/Images/Normal/069.JPG,val,0,normal,0.0010949444
+fryum/Data/Images/Normal/103.JPG,fit,0,normal,0.005140418
+fryum/Data/Images/Normal/483.JPG,fit,0,normal,0.043557223
+fryum/Data/Images/Normal/384.JPG,val,0,normal,0.006765497
+fryum/Data/Images/Normal/460.JPG,fit,0,normal,0.0014578389
+fryum/Data/Images/Normal/479.JPG,fit,0,normal,0.008835304
+fryum/Data/Images/Normal/429.JPG,fit,0,normal,0.000116341915
+fryum/Data/Images/Normal/422.JPG,fit,0,normal,0.0024551537
+fryum/Data/Images/Normal/120.JPG,fit,0,normal,0.005404231
+fryum/Data/Images/Normal/147.JPG,fit,0,normal,0.0031300294
+fryum/Data/Images/Normal/334.JPG,fit,0,normal,0.0007425938
+fryum/Data/Images/Normal/142.JPG,fit,0,normal,0.004424896
+fryum/Data/Images/Normal/229.JPG,fit,0,normal,0.0011526488
+fryum/Data/Images/Normal/362.JPG,fit,0,normal,0.00948971
+fryum/Data/Images/Normal/053.JPG,fit,0,normal,0.5335991
+fryum/Data/Images/Normal/131.JPG,fit,0,normal,0.006758349
+fryum/Data/Images/Normal/100.JPG,fit,0,normal,0.0026964901
+fryum/Data/Images/Normal/475.JPG,fit,0,normal,0.00031614924
+fryum/Data/Images/Normal/188.JPG,val,0,normal,0.0034208568
+fryum/Data/Images/Normal/005.JPG,fit,0,normal,0.4794141
+fryum/Data/Images/Normal/101.JPG,fit,0,normal,0.001040483
+fryum/Data/Images/Normal/448.JPG,fit,0,normal,0.0008365158
+fryum/Data/Images/Normal/205.JPG,fit,0,normal,0.0007751561
+fryum/Data/Images/Normal/325.JPG,fit,0,normal,0.0012762928
+fryum/Data/Images/Normal/347.JPG,fit,0,normal,0.005766367
+fryum/Data/Images/Normal/023.JPG,fit,0,normal,0.0020240652
+fryum/Data/Images/Normal/223.JPG,fit,0,normal,0.00020491621
+fryum/Data/Images/Normal/003.JPG,val,0,normal,0.29423812
+fryum/Data/Images/Normal/138.JPG,fit,0,normal,0.001371697
+fryum/Data/Images/Normal/435.JPG,fit,0,normal,0.0003538585
+fryum/Data/Images/Normal/027.JPG,fit,0,normal,0.001834106
+fryum/Data/Images/Normal/070.JPG,val,0,normal,0.029138949
+fryum/Data/Images/Normal/312.JPG,fit,0,normal,0.0029350158
+fryum/Data/Images/Normal/419.JPG,fit,0,normal,0.08275276
+fryum/Data/Images/Normal/181.JPG,fit,0,normal,0.016242094
+fryum/Data/Images/Normal/363.JPG,fit,0,normal,0.0017641445
+fryum/Data/Images/Normal/093.JPG,fit,0,normal,0.0004581635
+fryum/Data/Images/Normal/171.JPG,fit,0,normal,0.0103680445
+fryum/Data/Images/Normal/020.JPG,fit,0,normal,0.0065231635
+fryum/Data/Images/Normal/057.JPG,fit,0,normal,0.0010835732
+fryum/Data/Images/Normal/417.JPG,fit,0,normal,0.0019584582
+fryum/Data/Images/Normal/252.JPG,fit,0,normal,0.00027810704
+fryum/Data/Images/Normal/279.JPG,fit,0,normal,0.00016699206
+fryum/Data/Images/Normal/163.JPG,fit,0,normal,6.716394e-05
+fryum/Data/Images/Normal/454.JPG,fit,0,normal,0.0010931216
+fryum/Data/Images/Normal/494.JPG,fit,0,normal,0.00042077826
+fryum/Data/Images/Normal/037.JPG,val,0,normal,0.0024209262
+fryum/Data/Images/Normal/400.JPG,fit,0,normal,0.02311092
+fryum/Data/Images/Normal/293.JPG,val,0,normal,1.159044e-05
+fryum/Data/Images/Normal/104.JPG,fit,0,normal,0.00045840573
+fryum/Data/Images/Normal/178.JPG,fit,0,normal,0.00014188299
+fryum/Data/Images/Normal/272.JPG,fit,0,normal,7.0319285e-05
+fryum/Data/Images/Normal/210.JPG,fit,0,normal,0.10646156
+fryum/Data/Images/Normal/141.JPG,fit,0,normal,0.0006688324
+fryum/Data/Images/Normal/304.JPG,fit,0,normal,0.0020674318
+fryum/Data/Images/Normal/305.JPG,fit,0,normal,0.00072749937
+fryum/Data/Images/Normal/125.JPG,fit,0,normal,0.010448467
+fryum/Data/Images/Normal/154.JPG,val,0,normal,0.0005204007
+fryum/Data/Images/Normal/225.JPG,fit,0,normal,0.00029633712
+fryum/Data/Images/Normal/274.JPG,fit,0,normal,0.0015283608
+fryum/Data/Images/Normal/029.JPG,fit,0,normal,0.72386134
+fryum/Data/Images/Normal/372.JPG,fit,0,normal,0.023359612
+fryum/Data/Images/Normal/193.JPG,fit,0,normal,0.0033057167
+fryum/Data/Images/Normal/306.JPG,val,0,normal,0.0036320311
+fryum/Data/Images/Normal/065.JPG,fit,0,normal,0.020043919
+fryum/Data/Images/Normal/404.JPG,fit,0,normal,0.005348225
+fryum/Data/Images/Normal/153.JPG,val,0,normal,0.00083986874
+fryum/Data/Images/Normal/466.JPG,fit,0,normal,0.00094201363
+fryum/Data/Images/Normal/247.JPG,fit,0,normal,1.4499564e-05
+fryum/Data/Images/Normal/394.JPG,fit,0,normal,0.06106159
+fryum/Data/Images/Normal/308.JPG,fit,0,normal,0.00067420496
+fryum/Data/Images/Normal/395.JPG,val,0,normal,0.00018878627
+fryum/Data/Images/Normal/233.JPG,fit,0,normal,0.0038674118
+fryum/Data/Images/Normal/486.JPG,fit,0,normal,0.011318619
+fryum/Data/Images/Normal/021.JPG,fit,0,normal,0.024288112
+fryum/Data/Images/Normal/278.JPG,fit,0,normal,0.00031848197
+fryum/Data/Images/Normal/316.JPG,fit,0,normal,0.07976624
+fryum/Data/Images/Normal/492.JPG,fit,0,normal,0.012817033
+fryum/Data/Images/Normal/183.JPG,fit,0,normal,0.00033122208
+fryum/Data/Images/Normal/406.JPG,fit,0,normal,0.001914182
+fryum/Data/Images/Normal/470.JPG,fit,0,normal,0.00024472256
+fryum/Data/Images/Normal/348.JPG,fit,0,normal,0.00018144058
+fryum/Data/Images/Normal/445.JPG,fit,0,normal,0.004861026
+fryum/Data/Images/Normal/140.JPG,fit,0,normal,0.015850805
+fryum/Data/Images/Normal/416.JPG,val,0,normal,0.0030083992
+fryum/Data/Images/Normal/420.JPG,val,0,normal,0.00043091798
+fryum/Data/Images/Normal/286.JPG,val,0,normal,0.00016714547
+fryum/Data/Images/Normal/499.JPG,fit,0,normal,0.008549212
+fryum/Data/Images/Normal/054.JPG,val,0,normal,8.347668e-05
+fryum/Data/Images/Normal/109.JPG,fit,0,normal,0.006078752
+fryum/Data/Images/Normal/298.JPG,fit,0,normal,0.0006109721
+fryum/Data/Images/Normal/034.JPG,fit,0,normal,0.32500726
+fryum/Data/Images/Normal/244.JPG,fit,0,normal,0.00022470798
+fryum/Data/Images/Normal/459.JPG,fit,0,normal,0.0010214593
+fryum/Data/Images/Normal/220.JPG,fit,0,normal,0.00042681975
+fryum/Data/Images/Normal/344.JPG,fit,0,normal,0.004697837
+fryum/Data/Images/Normal/204.JPG,fit,0,normal,0.00036187333
+fryum/Data/Images/Normal/072.JPG,fit,0,normal,0.0007068147
+fryum/Data/Images/Normal/402.JPG,fit,0,normal,0.00011499499
+fryum/Data/Images/Normal/412.JPG,fit,0,normal,0.018706637
+fryum/Data/Images/Normal/388.JPG,fit,0,normal,0.0010787422
+fryum/Data/Images/Normal/480.JPG,fit,0,normal,0.001014889
+fryum/Data/Images/Normal/309.JPG,val,0,normal,0.00014671822
+fryum/Data/Images/Normal/318.JPG,fit,0,normal,0.0012171181
+fryum/Data/Images/Normal/075.JPG,fit,0,normal,0.0057893265
+fryum/Data/Images/Normal/099.JPG,fit,0,normal,0.0001554379
+fryum/Data/Images/Normal/423.JPG,fit,0,normal,0.00020786168
+fryum/Data/Images/Normal/026.JPG,fit,0,normal,0.0021621368
+fryum/Data/Images/Normal/126.JPG,fit,0,normal,0.0002102364
+fryum/Data/Images/Normal/049.JPG,fit,0,normal,0.008045733
+fryum/Data/Images/Normal/236.JPG,fit,0,normal,3.0147054e-05
+fryum/Data/Images/Normal/453.JPG,val,0,normal,0.030033596
+fryum/Data/Images/Normal/172.JPG,fit,0,normal,0.0003985583
+fryum/Data/Images/Normal/146.JPG,fit,0,normal,0.012807642
+fryum/Data/Images/Normal/465.JPG,fit,0,normal,0.0016788186
+fryum/Data/Images/Normal/025.JPG,fit,0,normal,0.06022227
+fryum/Data/Images/Normal/401.JPG,fit,0,normal,0.0041344156
+fryum/Data/Images/Normal/430.JPG,fit,0,normal,0.0046732975
+fryum/Data/Images/Normal/285.JPG,fit,0,normal,0.0001162736
+fryum/Data/Images/Normal/237.JPG,fit,0,normal,0.021165533
+fryum/Data/Images/Normal/413.JPG,fit,0,normal,0.0055369837
+fryum/Data/Images/Normal/289.JPG,fit,0,normal,0.00042157486
+fryum/Data/Images/Normal/398.JPG,fit,0,normal,0.00082601904
+fryum/Data/Images/Normal/478.JPG,fit,0,normal,0.00055203855
+fryum/Data/Images/Normal/271.JPG,fit,0,normal,0.00031920784
+fryum/Data/Images/Normal/222.JPG,fit,0,normal,0.0005456154
+fryum/Data/Images/Normal/338.JPG,fit,0,normal,0.01270615
+fryum/Data/Images/Normal/043.JPG,fit,0,normal,0.00014710218
+fryum/Data/Images/Normal/324.JPG,fit,0,normal,0.0005939991
+fryum/Data/Images/Normal/414.JPG,fit,0,normal,0.00026998477
+fryum/Data/Images/Normal/387.JPG,fit,0,normal,0.055649225
+fryum/Data/Images/Normal/341.JPG,fit,0,normal,0.010050585
+fryum/Data/Images/Normal/209.JPG,val,0,normal,0.0126702385
+fryum/Data/Images/Normal/426.JPG,fit,0,normal,0.0034873595
+fryum/Data/Images/Normal/373.JPG,fit,0,normal,0.030012092
+fryum/Data/Images/Normal/217.JPG,fit,0,normal,0.001615939
+fryum/Data/Images/Normal/474.JPG,fit,0,normal,0.0015043224
+fryum/Data/Images/Normal/310.JPG,fit,0,normal,0.035460528
+fryum/Data/Images/Normal/353.JPG,val,0,normal,0.00045224343
+fryum/Data/Images/Normal/033.JPG,fit,0,normal,0.0014626042
+fryum/Data/Images/Normal/447.JPG,val,0,normal,0.00027076737
+fryum/Data/Images/Normal/144.JPG,fit,0,normal,0.0007556623
+fryum/Data/Images/Normal/106.JPG,fit,0,normal,0.0026922903
+fryum/Data/Images/Normal/040.JPG,fit,0,normal,0.08336061
+fryum/Data/Images/Normal/190.JPG,fit,0,normal,0.0012057406
+fryum/Data/Images/Normal/076.JPG,fit,0,normal,0.0011663052
+fryum/Data/Images/Normal/381.JPG,fit,0,normal,0.0043240143
+fryum/Data/Images/Normal/327.JPG,fit,0,normal,9.0191585e-05
+fryum/Data/Images/Normal/079.JPG,fit,0,normal,0.009082757
+fryum/Data/Images/Normal/019.JPG,val,0,normal,0.64134204
+fryum/Data/Images/Normal/219.JPG,fit,0,normal,6.997085e-05
+fryum/Data/Images/Normal/273.JPG,fit,0,normal,0.0006315672
+fryum/Data/Images/Normal/156.JPG,fit,0,normal,8.9518966e-05
+fryum/Data/Images/Normal/024.JPG,fit,0,normal,0.0041466807
+fryum/Data/Images/Normal/108.JPG,val,0,normal,9.036927e-05
+fryum/Data/Images/Normal/064.JPG,fit,0,normal,0.086526
+fryum/Data/Images/Normal/152.JPG,fit,0,normal,0.0022436397
+fryum/Data/Images/Normal/030.JPG,fit,0,normal,0.22505656
+fryum/Data/Images/Normal/269.JPG,fit,0,normal,0.0012780706
+fryum/Data/Images/Normal/294.JPG,fit,0,normal,0.00079063524
+fryum/Data/Images/Normal/202.JPG,fit,0,normal,0.002345174
+fryum/Data/Images/Normal/382.JPG,fit,0,normal,0.10122027
+fryum/Data/Images/Normal/114.JPG,fit,0,normal,0.004247391
+fryum/Data/Images/Normal/489.JPG,fit,0,normal,0.0016739289
+fryum/Data/Images/Normal/264.JPG,fit,0,normal,0.0003574528
+fryum/Data/Images/Normal/439.JPG,fit,0,normal,0.00072272064
+fryum/Data/Images/Normal/440.JPG,fit,0,normal,0.0005232285
+fryum/Data/Images/Normal/418.JPG,val,0,normal,0.058279134
+fryum/Data/Images/Normal/471.JPG,fit,0,normal,0.00029204643
+fryum/Data/Images/Normal/082.JPG,fit,0,normal,0.00030282728
+fryum/Data/Images/Normal/018.JPG,fit,0,normal,0.03843931
+fryum/Data/Images/Normal/074.JPG,fit,0,normal,0.0008925905
+fryum/Data/Images/Normal/203.JPG,fit,0,normal,0.0009664923
+fryum/Data/Images/Normal/009.JPG,val,0,normal,0.022906777
+fryum/Data/Images/Normal/115.JPG,fit,0,normal,0.11530446
+fryum/Data/Images/Normal/010.JPG,fit,0,normal,0.29059198
+fryum/Data/Images/Normal/477.JPG,fit,0,normal,0.0002242675
+fryum/Data/Images/Normal/484.JPG,fit,0,normal,0.024289355
+fryum/Data/Images/Normal/261.JPG,fit,0,normal,0.001410799
+fryum/Data/Images/Normal/129.JPG,fit,0,normal,0.2278111
+fryum/Data/Images/Normal/438.JPG,fit,0,normal,0.00026377244
+fryum/Data/Images/Normal/132.JPG,fit,0,normal,9.576996e-05
+fryum/Data/Images/Normal/096.JPG,fit,0,normal,0.0022445857
+fryum/Data/Images/Normal/215.JPG,fit,0,normal,0.00010388788
+fryum/Data/Images/Normal/175.JPG,val,0,normal,0.00012246035
+fryum/Data/Images/Normal/197.JPG,fit,0,normal,0.00012310523
+fryum/Data/Images/Normal/159.JPG,fit,0,normal,0.0003685016
+fryum/Data/Images/Normal/012.JPG,fit,0,normal,0.29243726
+fryum/Data/Images/Normal/058.JPG,fit,0,normal,0.042511743
+fryum/Data/Images/Normal/242.JPG,fit,0,normal,0.0010263103
+fryum/Data/Images/Normal/254.JPG,fit,0,normal,0.0002621528
+fryum/Data/Images/Normal/164.JPG,val,0,normal,0.12792078
+fryum/Data/Images/Normal/232.JPG,fit,0,normal,0.0020595293
+fryum/Data/Images/Normal/150.JPG,fit,0,normal,0.00010883099
+fryum/Data/Images/Normal/139.JPG,fit,0,normal,0.003081519
+fryum/Data/Images/Normal/456.JPG,val,0,normal,0.000727793
+fryum/Data/Images/Normal/449.JPG,val,0,normal,0.0037668233
+fryum/Data/Images/Anomaly/053.JPG,fit,1,fryum stuck together,0.988886
+fryum/Data/Images/Anomaly/037.JPG,fit,1,similar colour spot,0.99966323
+fryum/Data/Images/Anomaly/065.JPG,fit,1,"middle breakage,small scratches",0.99978405
+fryum/Data/Images/Anomaly/051.JPG,fit,1,fryum stuck together,0.9968426
+fryum/Data/Images/Anomaly/004.JPG,fit,1,burnt,0.9510267
+fryum/Data/Images/Anomaly/020.JPG,fit,1,different colour spot,0.98117375
+fryum/Data/Images/Anomaly/038.JPG,fit,1,different colour spot,0.97454745
+fryum/Data/Images/Anomaly/009.JPG,fit,1,burnt,0.9850242
+fryum/Data/Images/Anomaly/010.JPG,fit,1,corner or edge breakage,0.96956426
+fryum/Data/Images/Anomaly/081.JPG,fit,1,"similar colour spot,small scratches",0.9909729
+fryum/Data/Images/Anomaly/044.JPG,fit,1,fryum stuck together,0.99999833
+fryum/Data/Images/Anomaly/036.JPG,fit,1,different colour spot,0.9971615
+fryum/Data/Images/Anomaly/084.JPG,fit,1,similar colour spot,0.97255
+fryum/Data/Images/Anomaly/050.JPG,fit,1,fryum stuck together,0.9999999
+fryum/Data/Images/Anomaly/096.JPG,fit,1,similar colour spot,0.9934197
+fryum/Data/Images/Anomaly/090.JPG,fit,1,small scratches,0.9999622
+fryum/Data/Images/Anomaly/066.JPG,fit,1,"middle breakage,small scratches",0.9794632
+fryum/Data/Images/Anomaly/016.JPG,fit,1,middle breakage,0.9504714
+fryum/Data/Images/Anomaly/080.JPG,fit,1,"different colour spot,similar colour spot",0.9981086
+fryum/Data/Images/Anomaly/033.JPG,fit,1,different colour spot,0.99722797
+fryum/Data/Images/Anomaly/024.JPG,val,1,different colour spot,0.9269962
+fryum/Data/Images/Anomaly/052.JPG,fit,1,fryum stuck together,0.9979589
+fryum/Data/Images/Anomaly/091.JPG,fit,1,small scratches,0.998425
+fryum/Data/Images/Anomaly/099.JPG,fit,1,similar colour spot,0.98415035
+fryum/Data/Images/Anomaly/064.JPG,fit,1,middle breakage,0.99990356
+fryum/Data/Images/Anomaly/005.JPG,fit,1,burnt,0.9990088
+fryum/Data/Images/Anomaly/058.JPG,val,1,fryum stuck together,0.99999547
+fryum/Data/Images/Anomaly/076.JPG,val,1,middle breakage,0.94488853
+fryum/Data/Images/Anomaly/039.JPG,fit,1,different colour spot,0.9979851
+fryum/Data/Images/Anomaly/079.JPG,val,1,middle breakage,0.9999095
+fryum/Data/Images/Anomaly/023.JPG,fit,1,different colour spot,0.99993205
+fryum/Data/Images/Anomaly/094.JPG,fit,1,small scratches,0.96080005
+fryum/Data/Images/Anomaly/030.JPG,val,1,"different colour spot,similar colour spot",0.99961746
+fryum/Data/Images/Anomaly/073.JPG,val,1,middle breakage,0.20757133
+fryum/Data/Images/Anomaly/025.JPG,fit,1,different colour spot,0.9566129
+fryum/Data/Images/Anomaly/047.JPG,fit,1,fryum stuck together,0.9999881
+fryum/Data/Images/Anomaly/031.JPG,fit,1,different colour spot,0.9967204
+fryum/Data/Images/Anomaly/045.JPG,fit,1,fryum stuck together,0.9729868
+fryum/Data/Images/Anomaly/019.JPG,fit,1,corner or edge breakage,0.9988418
+fryum/Data/Images/Anomaly/087.JPG,fit,1,"similar colour spot,other",0.9943792
+fryum/Data/Images/Anomaly/042.JPG,fit,1,fryum stuck together,0.9999999
+fryum/Data/Images/Anomaly/068.JPG,fit,1,middle breakage,0.99874985
+fryum/Data/Images/Anomaly/095.JPG,fit,1,small scratches,0.9899289
+fryum/Data/Images/Anomaly/021.JPG,fit,1,different colour spot,0.9071515
+fryum/Data/Images/Anomaly/007.JPG,fit,1,similar colour spot,0.92548704
+fryum/Data/Images/Anomaly/067.JPG,fit,1,middle breakage,0.99944323
+fryum/Data/Images/Anomaly/046.JPG,val,1,fryum stuck together,0.9979297
+fryum/Data/Images/Anomaly/082.JPG,fit,1,"similar colour spot,small scratches",0.8936995
+fryum/Data/Images/Anomaly/011.JPG,fit,1,corner or edge breakage,0.98133254
+fryum/Data/Images/Anomaly/006.JPG,fit,1,burnt,0.99388194
+fryum/Data/Images/Anomaly/041.JPG,fit,1,fryum stuck together,0.9999958
+fryum/Data/Images/Anomaly/086.JPG,fit,1,similar colour spot,0.8847384
+fryum/Data/Images/Anomaly/088.JPG,fit,1,similar colour spot,0.9988716
+fryum/Data/Images/Anomaly/070.JPG,fit,1,middle breakage,0.98352575
+fryum/Data/Images/Anomaly/018.JPG,val,1,corner or edge breakage,0.9350604
+fryum/Data/Images/Anomaly/078.JPG,fit,1,middle breakage,0.9973381
+fryum/Data/Images/Anomaly/071.JPG,fit,1,middle breakage,0.98024106
+fryum/Data/Images/Anomaly/059.JPG,fit,1,fryum stuck together,0.9999801
+fryum/Data/Images/Anomaly/043.JPG,fit,1,fryum stuck together,0.99999595
+fryum/Data/Images/Anomaly/061.JPG,val,1,middle breakage,0.9999968
+fryum/Data/Images/Normal/317.JPG,test,0,normal,3.8025173e-05
+fryum/Data/Images/Normal/081.JPG,test,0,normal,0.009268131
+fryum/Data/Images/Normal/085.JPG,test,0,normal,0.15402895
+fryum/Data/Images/Normal/035.JPG,test,0,normal,0.031437736
+fryum/Data/Images/Normal/436.JPG,test,0,normal,0.0046491525
+fryum/Data/Images/Normal/361.JPG,test,0,normal,0.028782526
+fryum/Data/Images/Normal/094.JPG,test,0,normal,0.0004852067
+fryum/Data/Images/Normal/056.JPG,test,0,normal,0.21917978
+fryum/Data/Images/Normal/357.JPG,test,0,normal,3.802151e-05
+fryum/Data/Images/Normal/127.JPG,test,0,normal,0.0001628769
+fryum/Data/Images/Normal/143.JPG,test,0,normal,0.00021092487
+fryum/Data/Images/Normal/007.JPG,test,0,normal,0.049005337
+fryum/Data/Images/Normal/231.JPG,test,0,normal,0.00035283176
+fryum/Data/Images/Normal/008.JPG,test,0,normal,0.086925626
+fryum/Data/Images/Normal/042.JPG,test,0,normal,0.0102713015
+fryum/Data/Images/Normal/036.JPG,test,0,normal,0.6094399
+fryum/Data/Images/Normal/016.JPG,test,0,normal,0.40162382
+fryum/Data/Images/Normal/493.JPG,test,0,normal,0.0024202194
+fryum/Data/Images/Normal/282.JPG,test,0,normal,7.2024395e-06
+fryum/Data/Images/Normal/046.JPG,test,0,normal,0.0021126724
+fryum/Data/Images/Normal/092.JPG,test,0,normal,0.004416581
+fryum/Data/Images/Normal/299.JPG,test,0,normal,0.00404137
+fryum/Data/Images/Normal/281.JPG,test,0,normal,0.00015680253
+fryum/Data/Images/Normal/090.JPG,test,0,normal,0.00026161622
+fryum/Data/Images/Normal/467.JPG,test,0,normal,0.011200478
+fryum/Data/Images/Normal/450.JPG,test,0,normal,0.000953767
+fryum/Data/Images/Normal/307.JPG,test,0,normal,0.011978354
+fryum/Data/Images/Normal/234.JPG,test,0,normal,0.00084969646
+fryum/Data/Images/Normal/169.JPG,test,0,normal,0.0024617794
+fryum/Data/Images/Normal/313.JPG,test,0,normal,0.0002155006
+fryum/Data/Images/Normal/319.JPG,test,0,normal,0.0029195452
+fryum/Data/Images/Normal/366.JPG,test,0,normal,0.0020375687
+fryum/Data/Images/Normal/275.JPG,test,0,normal,0.0067770677
+fryum/Data/Images/Normal/000.JPG,test,0,normal,0.98684907
+fryum/Data/Images/Normal/177.JPG,test,0,normal,4.6437053e-05
+fryum/Data/Images/Normal/485.JPG,test,0,normal,0.00017174339
+fryum/Data/Images/Normal/182.JPG,test,0,normal,0.0013634071
+fryum/Data/Images/Normal/248.JPG,test,0,normal,0.00049412705
+fryum/Data/Images/Normal/211.JPG,test,0,normal,0.0001630113
+fryum/Data/Images/Normal/411.JPG,test,0,normal,0.06606069
+fryum/Data/Images/Normal/367.JPG,test,0,normal,0.0064209225
+fryum/Data/Images/Normal/444.JPG,test,0,normal,0.0003372822
+fryum/Data/Images/Normal/498.JPG,test,0,normal,0.0007690163
+fryum/Data/Images/Normal/186.JPG,test,0,normal,0.00014960399
+fryum/Data/Images/Normal/246.JPG,test,0,normal,0.005785277
+fryum/Data/Images/Normal/028.JPG,test,0,normal,0.013285797
+fryum/Data/Images/Normal/218.JPG,test,0,normal,0.00085267716
+fryum/Data/Images/Normal/105.JPG,test,0,normal,0.00032489674
+fryum/Data/Images/Normal/287.JPG,test,0,normal,7.374821e-05
+fryum/Data/Images/Normal/265.JPG,test,0,normal,9.400926e-05
+fryum/Data/Images/Normal/066.JPG,test,0,normal,0.19473442
+fryum/Data/Images/Normal/262.JPG,test,0,normal,0.00062268047
+fryum/Data/Images/Normal/196.JPG,test,0,normal,0.00070656405
+fryum/Data/Images/Normal/002.JPG,test,0,normal,0.166021
+fryum/Data/Images/Normal/476.JPG,test,0,normal,0.10079868
+fryum/Data/Images/Normal/365.JPG,test,0,normal,0.11600379
+fryum/Data/Images/Normal/337.JPG,test,0,normal,0.0025645883
+fryum/Data/Images/Normal/137.JPG,test,0,normal,0.021810785
+fryum/Data/Images/Normal/437.JPG,test,0,normal,9.9181474e-05
+fryum/Data/Images/Normal/180.JPG,test,0,normal,0.0005588191
+fryum/Data/Images/Normal/295.JPG,test,0,normal,0.0016874452
+fryum/Data/Images/Normal/442.JPG,test,0,normal,0.0055261613
+fryum/Data/Images/Normal/263.JPG,test,0,normal,0.0008711149
+fryum/Data/Images/Normal/207.JPG,test,0,normal,0.00037166875
+fryum/Data/Images/Normal/441.JPG,test,0,normal,0.0003645657
+fryum/Data/Images/Normal/399.JPG,test,0,normal,0.0017972095
+fryum/Data/Images/Normal/276.JPG,test,0,normal,0.00013531766
+fryum/Data/Images/Normal/102.JPG,test,0,normal,0.0012830903
+fryum/Data/Images/Normal/006.JPG,test,0,normal,0.017329236
+fryum/Data/Images/Normal/116.JPG,test,0,normal,0.00060049945
+fryum/Data/Images/Normal/257.JPG,test,0,normal,0.010577648
+fryum/Data/Images/Normal/086.JPG,test,0,normal,0.001826594
+fryum/Data/Images/Normal/087.JPG,test,0,normal,0.0022324051
+fryum/Data/Images/Normal/331.JPG,test,0,normal,0.021638103
+fryum/Data/Images/Normal/386.JPG,test,0,normal,0.0016969822
+fryum/Data/Images/Normal/296.JPG,test,0,normal,0.0017577459
+fryum/Data/Images/Normal/303.JPG,test,0,normal,0.0006345731
+fryum/Data/Images/Normal/314.JPG,test,0,normal,0.0005368944
+fryum/Data/Images/Normal/360.JPG,test,0,normal,0.12625341
+fryum/Data/Images/Normal/157.JPG,test,0,normal,0.00031153133
+fryum/Data/Images/Normal/022.JPG,test,0,normal,0.018481411
+fryum/Data/Images/Normal/240.JPG,test,0,normal,0.0005925868
+fryum/Data/Images/Normal/462.JPG,test,0,normal,0.0006004711
+fryum/Data/Images/Normal/375.JPG,test,0,normal,0.0009000212
+fryum/Data/Images/Normal/250.JPG,test,0,normal,0.0010947457
+fryum/Data/Images/Normal/189.JPG,test,0,normal,0.0006075178
+fryum/Data/Images/Normal/468.JPG,test,0,normal,9.788952e-05
+fryum/Data/Images/Normal/266.JPG,test,0,normal,0.00070341513
+fryum/Data/Images/Normal/083.JPG,test,0,normal,0.004626829
+fryum/Data/Images/Normal/055.JPG,test,0,normal,0.043236908
+fryum/Data/Images/Normal/260.JPG,test,0,normal,0.004553478
+fryum/Data/Images/Normal/339.JPG,test,0,normal,0.7318292
+fryum/Data/Images/Normal/446.JPG,test,0,normal,0.04702604
+fryum/Data/Images/Normal/044.JPG,test,0,normal,0.014978261
+fryum/Data/Images/Normal/191.JPG,test,0,normal,0.00022739476
+fryum/Data/Images/Normal/377.JPG,test,0,normal,0.0023205876
+fryum/Data/Images/Normal/345.JPG,test,0,normal,0.0004818014
+fryum/Data/Images/Normal/397.JPG,test,0,normal,0.0860315
+fryum/Data/Images/Normal/359.JPG,test,0,normal,0.00051356613
+fryum/Data/Images/Normal/280.JPG,test,0,normal,7.6036464e-05
+fryum/Data/Images/Normal/187.JPG,test,0,normal,0.004099131
+fryum/Data/Images/Normal/088.JPG,test,0,normal,0.09033885
+fryum/Data/Images/Normal/340.JPG,test,0,normal,0.24713832
+fryum/Data/Images/Normal/212.JPG,test,0,normal,0.0074115507
+fryum/Data/Images/Normal/206.JPG,test,0,normal,0.00030723415
+fryum/Data/Images/Normal/424.JPG,test,0,normal,0.0006655215
+fryum/Data/Images/Normal/124.JPG,test,0,normal,0.06178284
+fryum/Data/Images/Normal/245.JPG,test,0,normal,0.0005937379
+fryum/Data/Images/Normal/017.JPG,test,0,normal,0.21387564
+fryum/Data/Images/Normal/301.JPG,test,0,normal,0.00058907096
+fryum/Data/Images/Normal/201.JPG,test,0,normal,0.00016551114
+fryum/Data/Images/Normal/258.JPG,test,0,normal,0.0027914336
+fryum/Data/Images/Normal/255.JPG,test,0,normal,0.050684743
+fryum/Data/Images/Normal/300.JPG,test,0,normal,0.00096128526
+fryum/Data/Images/Normal/145.JPG,test,0,normal,0.0015371733
+fryum/Data/Images/Normal/155.JPG,test,0,normal,3.941145e-05
+fryum/Data/Images/Normal/097.JPG,test,0,normal,7.027792e-05
+fryum/Data/Images/Normal/343.JPG,test,0,normal,0.0075431853
+fryum/Data/Images/Normal/259.JPG,test,0,normal,0.021135163
+fryum/Data/Images/Normal/452.JPG,test,0,normal,0.0052370997
+fryum/Data/Images/Normal/256.JPG,test,0,normal,0.00010128223
+fryum/Data/Images/Normal/364.JPG,test,0,normal,0.0005575518
+fryum/Data/Images/Normal/469.JPG,test,0,normal,0.022240885
+fryum/Data/Images/Normal/170.JPG,test,0,normal,0.00050092925
+fryum/Data/Images/Normal/380.JPG,test,0,normal,0.25648037
+fryum/Data/Images/Normal/061.JPG,test,0,normal,0.10438937
+fryum/Data/Images/Normal/151.JPG,test,0,normal,0.0065819747
+fryum/Data/Images/Normal/370.JPG,test,0,normal,0.3362313
+fryum/Data/Images/Normal/322.JPG,test,0,normal,0.0056088446
+fryum/Data/Images/Normal/095.JPG,test,0,normal,0.73571205
+fryum/Data/Images/Normal/051.JPG,test,0,normal,0.092039995
+fryum/Data/Images/Normal/328.JPG,test,0,normal,8.1143015e-05
+fryum/Data/Images/Normal/284.JPG,test,0,normal,0.00029996588
+fryum/Data/Images/Normal/428.JPG,test,0,normal,0.16255961
+fryum/Data/Images/Normal/213.JPG,test,0,normal,0.00042025236
+fryum/Data/Images/Normal/464.JPG,test,0,normal,0.00014824868
+fryum/Data/Images/Normal/148.JPG,test,0,normal,0.00029074543
+fryum/Data/Images/Normal/235.JPG,test,0,normal,0.0025549326
+fryum/Data/Images/Normal/490.JPG,test,0,normal,0.00014339312
+fryum/Data/Images/Normal/112.JPG,test,0,normal,0.00076923356
+fryum/Data/Images/Normal/346.JPG,test,0,normal,0.00034731714
+fryum/Data/Images/Normal/118.JPG,test,0,normal,0.0006765836
+fryum/Data/Images/Normal/176.JPG,test,0,normal,0.0015368337
+fryum/Data/Images/Normal/119.JPG,test,0,normal,0.00045591829
+fryum/Data/Images/Normal/283.JPG,test,0,normal,0.0004567134
+fryum/Data/Images/Normal/491.JPG,test,0,normal,0.04756877
+fryum/Data/Images/Normal/224.JPG,test,0,normal,3.8780705e-05
+fryum/Data/Images/Normal/495.JPG,test,0,normal,0.021522485
+fryum/Data/Images/Normal/113.JPG,test,0,normal,0.028073262
+fryum/Data/Images/Normal/270.JPG,test,0,normal,0.00039529582
+fryum/Data/Images/Normal/481.JPG,test,0,normal,0.03961648
+fryum/Data/Images/Normal/371.JPG,test,0,normal,0.0017703923
+fryum/Data/Images/Normal/216.JPG,test,0,normal,7.377466e-05
+fryum/Data/Images/Normal/110.JPG,test,0,normal,6.360226e-05
+fryum/Data/Images/Normal/351.JPG,test,0,normal,0.00045595935
+fryum/Data/Images/Normal/195.JPG,test,0,normal,0.00065720844
+fryum/Data/Images/Normal/451.JPG,test,0,normal,0.0022069844
+fryum/Data/Images/Normal/004.JPG,test,0,normal,0.9669667
+fryum/Data/Images/Normal/277.JPG,test,0,normal,0.0003078141
+fryum/Data/Images/Normal/332.JPG,test,0,normal,0.0021555093
+fryum/Data/Images/Normal/013.JPG,test,0,normal,0.010226714
+fryum/Data/Images/Normal/011.JPG,test,0,normal,0.96630883
+fryum/Data/Images/Normal/015.JPG,test,0,normal,0.64800143
+fryum/Data/Images/Normal/162.JPG,test,0,normal,7.070828e-05
+fryum/Data/Images/Normal/461.JPG,test,0,normal,0.00083708356
+fryum/Data/Images/Normal/052.JPG,test,0,normal,0.31739676
+fryum/Data/Images/Normal/302.JPG,test,0,normal,0.00016442814
+fryum/Data/Images/Normal/117.JPG,test,0,normal,0.00036699165
+fryum/Data/Images/Normal/496.JPG,test,0,normal,0.00039103528
+fryum/Data/Images/Normal/369.JPG,test,0,normal,0.005541901
+fryum/Data/Images/Normal/136.JPG,test,0,normal,0.00012830648
+fryum/Data/Images/Normal/228.JPG,test,0,normal,0.00029723695
+fryum/Data/Images/Normal/356.JPG,test,0,normal,0.0007490031
+fryum/Data/Images/Normal/001.JPG,test,0,normal,0.9977912
+fryum/Data/Images/Normal/392.JPG,test,0,normal,0.0007096291
+fryum/Data/Images/Normal/390.JPG,test,0,normal,0.0006761817
+fryum/Data/Images/Normal/311.JPG,test,0,normal,0.010029219
+fryum/Data/Images/Normal/221.JPG,test,0,normal,0.00022871373
+fryum/Data/Images/Normal/199.JPG,test,0,normal,6.181896e-06
+fryum/Data/Images/Normal/427.JPG,test,0,normal,0.0019169552
+fryum/Data/Images/Normal/457.JPG,test,0,normal,0.00075792824
+fryum/Data/Images/Normal/014.JPG,test,0,normal,0.0041691177
+fryum/Data/Images/Normal/249.JPG,test,0,normal,0.041642748
+fryum/Data/Images/Normal/048.JPG,test,0,normal,0.0019872463
+fryum/Data/Images/Normal/107.JPG,test,0,normal,0.00083430915
+fryum/Data/Images/Normal/403.JPG,test,0,normal,0.6284608
+fryum/Data/Images/Normal/194.JPG,test,0,normal,0.00022258288
+fryum/Data/Images/Normal/333.JPG,test,0,normal,0.0012390239
+fryum/Data/Images/Normal/241.JPG,test,0,normal,0.00033226862
+fryum/Data/Images/Normal/230.JPG,test,0,normal,0.040555168
+fryum/Data/Images/Normal/389.JPG,test,0,normal,0.0053515187
+fryum/Data/Images/Normal/253.JPG,test,0,normal,0.59164757
+fryum/Data/Images/Normal/060.JPG,test,0,normal,0.0004849459
+fryum/Data/Images/Normal/130.JPG,test,0,normal,0.00026482574
+fryum/Data/Images/Normal/032.JPG,test,0,normal,0.0124421865
+fryum/Data/Images/Normal/391.JPG,test,0,normal,0.26140913
+fryum/Data/Images/Normal/410.JPG,test,0,normal,0.015222195
+fryum/Data/Images/Normal/433.JPG,test,0,normal,0.0007420237
+fryum/Data/Images/Normal/291.JPG,test,0,normal,0.0005677214
+fryum/Data/Images/Normal/068.JPG,test,0,normal,0.013609334
+fryum/Data/Images/Anomaly/022.JPG,test,1,similar colour spot,0.9991429
+fryum/Data/Images/Anomaly/014.JPG,test,1,corner or edge breakage,0.36276245
+fryum/Data/Images/Anomaly/035.JPG,test,1,similar colour spot,0.9989266
+fryum/Data/Images/Anomaly/093.JPG,test,1,small scratches,0.9311975
+fryum/Data/Images/Anomaly/056.JPG,test,1,fryum stuck together,0.99641365
+fryum/Data/Images/Anomaly/028.JPG,test,1,"similar colour spot,small scratches",0.87531036
+fryum/Data/Images/Anomaly/098.JPG,test,1,"similar colour spot,small scratches",0.1280122
+fryum/Data/Images/Anomaly/054.JPG,test,1,fryum stuck together,0.99973017
+fryum/Data/Images/Anomaly/027.JPG,test,1,different colour spot,0.468042
+fryum/Data/Images/Anomaly/089.JPG,test,1,similar colour spot,0.99975234
+fryum/Data/Images/Anomaly/001.JPG,test,1,burnt,0.94070935
+fryum/Data/Images/Anomaly/069.JPG,test,1,"middle breakage,similar colour spot",0.9493149
+fryum/Data/Images/Anomaly/074.JPG,test,1,middle breakage,0.4286252
+fryum/Data/Images/Anomaly/002.JPG,test,1,burnt,0.32083958
+fryum/Data/Images/Anomaly/085.JPG,test,1,"different colour spot,similar colour spot",0.030987732
+fryum/Data/Images/Anomaly/040.JPG,test,1,fryum stuck together,0.99716514
+fryum/Data/Images/Anomaly/013.JPG,test,1,corner or edge breakage,0.12633915
+fryum/Data/Images/Anomaly/075.JPG,test,1,middle breakage,0.01610242
+fryum/Data/Images/Anomaly/029.JPG,test,1,different colour spot,0.74285555
+fryum/Data/Images/Anomaly/034.JPG,test,1,different colour spot,0.55679625
+fryum/Data/Images/Anomaly/092.JPG,test,1,small scratches,0.99705625
+fryum/Data/Images/Anomaly/000.JPG,test,1,burnt,0.99995387
+fryum/Data/Images/Anomaly/077.JPG,test,1,middle breakage,0.8120102
+fryum/Data/Images/Anomaly/055.JPG,test,1,fryum stuck together,0.99922717
+fryum/Data/Images/Anomaly/049.JPG,test,1,fryum stuck together,0.91213465
+fryum/Data/Images/Anomaly/003.JPG,test,1,burnt,0.9576673
+fryum/Data/Images/Anomaly/062.JPG,test,1,middle breakage,0.9140933
+fryum/Data/Images/Anomaly/012.JPG,test,1,corner or edge breakage,0.023092352
+fryum/Data/Images/Anomaly/026.JPG,test,1,"different colour spot,similar colour spot",0.28416714
+fryum/Data/Images/Anomaly/048.JPG,test,1,fryum stuck together,0.9999902
+fryum/Data/Images/Anomaly/083.JPG,test,1,similar colour spot,0.97853893
+fryum/Data/Images/Anomaly/060.JPG,test,1,middle breakage,0.029597508
+fryum/Data/Images/Anomaly/057.JPG,test,1,fryum stuck together,0.99214244
+fryum/Data/Images/Anomaly/063.JPG,test,1,middle breakage,0.9960949
+fryum/Data/Images/Anomaly/015.JPG,test,1,corner or edge breakage,0.6914744
+fryum/Data/Images/Anomaly/032.JPG,test,1,different colour spot,0.9989998
+fryum/Data/Images/Anomaly/008.JPG,test,1,burnt,0.98246574
+fryum/Data/Images/Anomaly/097.JPG,test,1,similar colour spot,0.6164724
+fryum/Data/Images/Anomaly/072.JPG,test,1,middle breakage,0.82894355
+fryum/Data/Images/Anomaly/017.JPG,test,1,"corner or edge breakage,small scratches",0.9444025

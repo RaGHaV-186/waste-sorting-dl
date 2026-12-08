@@ -1,0 +1,2 @@
+exp,category,auroc,aupr,recall_at_thr,false_alarm_test,threshold,ms_per_image,pixel_auroc,bank_patches
+E6,chewinggum,0.988681592039801,0.9707162380166009,0.95,0.11940298507462686,1.4220741987228394,12.041195804281537,0.991882458631077,20064

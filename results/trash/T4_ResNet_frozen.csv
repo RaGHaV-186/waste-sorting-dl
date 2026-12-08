@@ -1,0 +1,2 @@
+exp,accuracy,macro_f1,val_accuracy,ms_per_image,stopped_epoch,recall_Cardboard,recall_Food Organics,recall_Glass,recall_Metal,recall_Miscellaneous Trash,recall_Paper,recall_Plastic,recall_Textile Trash,recall_Vegetation
+T4_ResNet_frozen,0.8106591865357644,0.801428061926385,0.7966339410939691,2.644527128992464,26,0.7681159420289855,0.7580645161290323,0.8571428571428571,0.8739495798319328,0.6216216216216216,0.8666666666666667,0.8115942028985508,0.75,0.9384615384615385

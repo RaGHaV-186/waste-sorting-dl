@@ -1,0 +1,2 @@
+exp,category,auroc,aupr,recall_at_thr,false_alarm_test,threshold,ms_per_image
+MV_E0oc,zipper,0.9359243697478992,0.9533818890413598,0.9243697478991597,0.15625,44.446523666381836,2.853478339525194

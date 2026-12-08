@@ -1,0 +1,2 @@
+exp,category,auroc,aupr,recall_at_thr,false_alarm_test,threshold,ms_per_image
+MV_E0oc,leather,0.8763586956521738,0.9598772316342159,0.9130434782608695,0.53125,42.717935943603514,3.0025984954673373

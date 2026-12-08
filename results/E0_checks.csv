@@ -1,0 +1,21 @@
+category,check,auroc,n_test_defects
+pcb1,A only-colour,0.971766169154229,
+pcb1,A only-hog,0.9587064676616915,
+pcb1,A only-lbp,0.8621268656716418,
+pcb1,B unseen 'melt',0.9598258706467662,20.0
+pcb1,B seen types (same model),0.9758706467661692,
+capsules,A only-colour,0.849896265560166,
+capsules,A only-hog,0.745643153526971,
+capsules,A only-lbp,0.7768672199170125,
+capsules,B unseen 'leak',0.7955739972337483,15.0
+capsules,B seen types (same model),0.8375103734439834,
+candle,A only-colour,0.993875,
+candle,A only-hog,0.957625,
+candle,A only-lbp,0.8262499999999999,
+candle,B unseen 'different colour spot',0.974375,8.0
+candle,B seen types (same model),0.993984375,
+cashew,A only-colour,0.973125,
+cashew,A only-hog,0.94675,
+cashew,A only-lbp,0.9461250000000001,
+cashew,B unseen 'small holes',0.975,9.0
+cashew,B seen types (same model),0.9703225806451611,

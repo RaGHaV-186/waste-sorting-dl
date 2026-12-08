@@ -1,0 +1,2 @@
+exp,accuracy,macro_f1,val_accuracy,ms_per_image,stopped_epoch,recall_Cardboard,recall_Food Organics,recall_Glass,recall_Metal,recall_Miscellaneous Trash,recall_Paper,recall_Plastic,recall_Textile Trash,recall_Vegetation
+T1_MLP,0.485273492286115,0.44494291133812364,0.5455820476858345,0.04471064814596095,11,0.4057971014492754,0.5,0.5238095238095238,0.5546218487394958,0.02702702702702703,0.44,0.6594202898550725,0.3125,0.7230769230769231

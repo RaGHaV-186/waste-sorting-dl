@@ -1,0 +1,2 @@
+exp,category,auroc,aupr,recall_at_thr,false_alarm_test,threshold,ms_per_image,stopped_epoch
+E4,capsules,0.8506224066390041,0.525562380128167,0.25,0.029045643153526972,0.7919785,2.031698539896876,299

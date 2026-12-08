@@ -1,0 +1,604 @@
+image,split,y,defect,score
+chewinggum/Data/Images/Normal/071.JPG,fit,0,normal,0.005825505
+chewinggum/Data/Images/Normal/128.JPG,val,0,normal,0.027620045
+chewinggum/Data/Images/Normal/462.JPG,fit,0,normal,0.020100554
+chewinggum/Data/Images/Normal/348.JPG,fit,0,normal,0.039226398
+chewinggum/Data/Images/Normal/163.JPG,fit,0,normal,0.0013472307
+chewinggum/Data/Images/Normal/123.JPG,fit,0,normal,0.0013926784
+chewinggum/Data/Images/Normal/084.JPG,fit,0,normal,0.0047873138
+chewinggum/Data/Images/Normal/078.JPG,fit,0,normal,0.0025134915
+chewinggum/Data/Images/Normal/401.JPG,fit,0,normal,0.0060752877
+chewinggum/Data/Images/Normal/067.JPG,fit,0,normal,0.009592059
+chewinggum/Data/Images/Normal/383.JPG,fit,0,normal,0.004198867
+chewinggum/Data/Images/Normal/412.JPG,fit,0,normal,0.014536337
+chewinggum/Data/Images/Normal/059.JPG,fit,0,normal,0.0040713227
+chewinggum/Data/Images/Normal/185.JPG,val,0,normal,0.0072392686
+chewinggum/Data/Images/Normal/165.JPG,fit,0,normal,0.0016699241
+chewinggum/Data/Images/Normal/098.JPG,fit,0,normal,0.0027815069
+chewinggum/Data/Images/Normal/491.JPG,fit,0,normal,0.005264784
+chewinggum/Data/Images/Normal/488.JPG,fit,0,normal,0.0070856744
+chewinggum/Data/Images/Normal/353.JPG,fit,0,normal,0.03528432
+chewinggum/Data/Images/Normal/394.JPG,fit,0,normal,0.006619483
+chewinggum/Data/Images/Normal/267.JPG,val,0,normal,0.0075276042
+chewinggum/Data/Images/Normal/142.JPG,val,0,normal,0.026908072
+chewinggum/Data/Images/Normal/073.JPG,fit,0,normal,0.003068368
+chewinggum/Data/Images/Normal/382.JPG,fit,0,normal,0.005724281
+chewinggum/Data/Images/Normal/220.JPG,fit,0,normal,0.0048205284
+chewinggum/Data/Images/Normal/338.JPG,fit,0,normal,0.0046228827
+chewinggum/Data/Images/Normal/309.JPG,fit,0,normal,0.016686847
+chewinggum/Data/Images/Normal/225.JPG,fit,0,normal,0.03521436
+chewinggum/Data/Images/Normal/372.JPG,fit,0,normal,0.003323895
+chewinggum/Data/Images/Normal/168.JPG,fit,0,normal,0.032101788
+chewinggum/Data/Images/Normal/336.JPG,fit,0,normal,0.026626172
+chewinggum/Data/Images/Normal/363.JPG,fit,0,normal,0.008309505
+chewinggum/Data/Images/Normal/396.JPG,fit,0,normal,0.0049675503
+chewinggum/Data/Images/Normal/411.JPG,fit,0,normal,0.0323356
+chewinggum/Data/Images/Normal/352.JPG,val,0,normal,0.005064369
+chewinggum/Data/Images/Normal/467.JPG,fit,0,normal,0.03854956
+chewinggum/Data/Images/Normal/178.JPG,fit,0,normal,0.004819442
+chewinggum/Data/Images/Normal/376.JPG,fit,0,normal,0.009245894
+chewinggum/Data/Images/Normal/063.JPG,fit,0,normal,0.0030302429
+chewinggum/Data/Images/Normal/047.JPG,fit,0,normal,0.0014229626
+chewinggum/Data/Images/Normal/062.JPG,fit,0,normal,0.006831557
+chewinggum/Data/Images/Normal/038.JPG,fit,0,normal,0.0014811172
+chewinggum/Data/Images/Normal/288.JPG,fit,0,normal,0.013612176
+chewinggum/Data/Images/Normal/171.JPG,fit,0,normal,0.0068915994
+chewinggum/Data/Images/Normal/161.JPG,fit,0,normal,0.0049703247
+chewinggum/Data/Images/Normal/454.JPG,fit,0,normal,0.0030441324
+chewinggum/Data/Images/Normal/379.JPG,fit,0,normal,0.0052947477
+chewinggum/Data/Images/Normal/478.JPG,fit,0,normal,0.009921255
+chewinggum/Data/Images/Normal/111.JPG,val,0,normal,0.0045112465
+chewinggum/Data/Images/Normal/227.JPG,val,0,normal,0.019695522
+chewinggum/Data/Images/Normal/188.JPG,val,0,normal,0.0017304305
+chewinggum/Data/Images/Normal/122.JPG,fit,0,normal,0.0048478334
+chewinggum/Data/Images/Normal/347.JPG,val,0,normal,0.02292937
+chewinggum/Data/Images/Normal/279.JPG,val,0,normal,0.007165021
+chewinggum/Data/Images/Normal/244.JPG,val,0,normal,0.008045211
+chewinggum/Data/Images/Normal/147.JPG,fit,0,normal,0.004886472
+chewinggum/Data/Images/Normal/214.JPG,fit,0,normal,0.0030575858
+chewinggum/Data/Images/Normal/080.JPG,fit,0,normal,0.0032700999
+chewinggum/Data/Images/Normal/367.JPG,val,0,normal,0.14444456
+chewinggum/Data/Images/Normal/204.JPG,fit,0,normal,0.0021676847
+chewinggum/Data/Images/Normal/423.JPG,fit,0,normal,0.006657503
+chewinggum/Data/Images/Normal/041.JPG,fit,0,normal,0.01645448
+chewinggum/Data/Images/Normal/160.JPG,fit,0,normal,0.0023739326
+chewinggum/Data/Images/Normal/089.JPG,fit,0,normal,0.0018535056
+chewinggum/Data/Images/Normal/134.JPG,fit,0,normal,0.0015906745
+chewinggum/Data/Images/Normal/305.JPG,fit,0,normal,0.0036872416
+chewinggum/Data/Images/Normal/208.JPG,fit,0,normal,0.029698927
+chewinggum/Data/Images/Normal/321.JPG,fit,0,normal,0.0057151476
+chewinggum/Data/Images/Normal/031.JPG,fit,0,normal,0.0050775986
+chewinggum/Data/Images/Normal/324.JPG,fit,0,normal,0.012208053
+chewinggum/Data/Images/Normal/415.JPG,fit,0,normal,0.0020916527
+chewinggum/Data/Images/Normal/297.JPG,val,0,normal,0.002757726
+chewinggum/Data/Images/Normal/077.JPG,fit,0,normal,0.009393828
+chewinggum/Data/Images/Normal/226.JPG,fit,0,normal,0.0021198774
+chewinggum/Data/Images/Normal/471.JPG,fit,0,normal,0.011735384
+chewinggum/Data/Images/Normal/045.JPG,fit,0,normal,0.0030658382
+chewinggum/Data/Images/Normal/269.JPG,fit,0,normal,0.0026930226
+chewinggum/Data/Images/Normal/459.JPG,fit,0,normal,0.03654055
+chewinggum/Data/Images/Normal/135.JPG,fit,0,normal,0.008452706
+chewinggum/Data/Images/Normal/320.JPG,fit,0,normal,0.002180158
+chewinggum/Data/Images/Normal/120.JPG,val,0,normal,0.004439751
+chewinggum/Data/Images/Normal/293.JPG,fit,0,normal,0.0040432187
+chewinggum/Data/Images/Normal/458.JPG,fit,0,normal,0.01881991
+chewinggum/Data/Images/Normal/329.JPG,fit,0,normal,0.009597897
+chewinggum/Data/Images/Normal/173.JPG,fit,0,normal,0.019692522
+chewinggum/Data/Images/Normal/315.JPG,fit,0,normal,0.005149666
+chewinggum/Data/Images/Normal/200.JPG,fit,0,normal,0.0026493652
+chewinggum/Data/Images/Normal/326.JPG,val,0,normal,0.0067569157
+chewinggum/Data/Images/Normal/050.JPG,val,0,normal,0.002095127
+chewinggum/Data/Images/Normal/446.JPG,fit,0,normal,0.025474457
+chewinggum/Data/Images/Normal/192.JPG,fit,0,normal,0.004237364
+chewinggum/Data/Images/Normal/251.JPG,val,0,normal,0.011840321
+chewinggum/Data/Images/Normal/431.JPG,fit,0,normal,0.006822252
+chewinggum/Data/Images/Normal/405.JPG,fit,0,normal,0.004701111
+chewinggum/Data/Images/Normal/476.JPG,fit,0,normal,0.0035690286
+chewinggum/Data/Images/Normal/131.JPG,fit,0,normal,0.0014305332
+chewinggum/Data/Images/Normal/005.JPG,fit,0,normal,0.004523289
+chewinggum/Data/Images/Normal/101.JPG,fit,0,normal,0.0038615307
+chewinggum/Data/Images/Normal/229.JPG,fit,0,normal,0.017228909
+chewinggum/Data/Images/Normal/158.JPG,val,0,normal,0.07642899
+chewinggum/Data/Images/Normal/292.JPG,fit,0,normal,0.0028051334
+chewinggum/Data/Images/Normal/398.JPG,fit,0,normal,0.0026885145
+chewinggum/Data/Images/Normal/436.JPG,val,0,normal,0.005267407
+chewinggum/Data/Images/Normal/091.JPG,fit,0,normal,0.0026495252
+chewinggum/Data/Images/Normal/422.JPG,fit,0,normal,0.012081818
+chewinggum/Data/Images/Normal/323.JPG,fit,0,normal,0.011197169
+chewinggum/Data/Images/Normal/344.JPG,val,0,normal,0.079995774
+chewinggum/Data/Images/Normal/418.JPG,fit,0,normal,0.040910486
+chewinggum/Data/Images/Normal/069.JPG,fit,0,normal,0.0011167964
+chewinggum/Data/Images/Normal/103.JPG,fit,0,normal,0.013179476
+chewinggum/Data/Images/Normal/486.JPG,fit,0,normal,0.03698564
+chewinggum/Data/Images/Normal/237.JPG,fit,0,normal,0.013501655
+chewinggum/Data/Images/Normal/463.JPG,fit,0,normal,0.002384675
+chewinggum/Data/Images/Normal/272.JPG,fit,0,normal,0.012376957
+chewinggum/Data/Images/Normal/432.JPG,fit,0,normal,0.024793478
+chewinggum/Data/Images/Normal/121.JPG,fit,0,normal,0.010000485
+chewinggum/Data/Images/Normal/466.JPG,fit,0,normal,0.0023992462
+chewinggum/Data/Images/Normal/298.JPG,fit,0,normal,0.021711959
+chewinggum/Data/Images/Normal/273.JPG,fit,0,normal,0.010304103
+chewinggum/Data/Images/Normal/198.JPG,fit,0,normal,0.023666654
+chewinggum/Data/Images/Normal/434.JPG,fit,0,normal,0.0074909576
+chewinggum/Data/Images/Normal/243.JPG,val,0,normal,0.016359653
+chewinggum/Data/Images/Normal/053.JPG,fit,0,normal,0.021118043
+chewinggum/Data/Images/Normal/133.JPG,fit,0,normal,0.00075611036
+chewinggum/Data/Images/Normal/100.JPG,fit,0,normal,0.0038207758
+chewinggum/Data/Images/Normal/354.JPG,fit,0,normal,0.011025897
+chewinggum/Data/Images/Normal/400.JPG,fit,0,normal,0.0111208325
+chewinggum/Data/Images/Normal/205.JPG,fit,0,normal,0.0015280574
+chewinggum/Data/Images/Normal/138.JPG,fit,0,normal,0.0010134832
+chewinggum/Data/Images/Normal/350.JPG,fit,0,normal,0.0068041147
+chewinggum/Data/Images/Normal/023.JPG,val,0,normal,0.0059772125
+chewinggum/Data/Images/Normal/286.JPG,fit,0,normal,0.008330565
+chewinggum/Data/Images/Normal/003.JPG,fit,0,normal,0.004801748
+chewinggum/Data/Images/Normal/361.JPG,fit,0,normal,0.025057763
+chewinggum/Data/Images/Normal/438.JPG,val,0,normal,0.03334081
+chewinggum/Data/Images/Normal/027.JPG,fit,0,normal,0.002715405
+chewinggum/Data/Images/Normal/070.JPG,fit,0,normal,0.0059027025
+chewinggum/Data/Images/Normal/448.JPG,fit,0,normal,0.0038935186
+chewinggum/Data/Images/Normal/149.JPG,fit,0,normal,0.0011802652
+chewinggum/Data/Images/Normal/184.JPG,fit,0,normal,0.0010979343
+chewinggum/Data/Images/Normal/210.JPG,fit,0,normal,0.009405256
+chewinggum/Data/Images/Normal/093.JPG,fit,0,normal,0.021139948
+chewinggum/Data/Images/Normal/174.JPG,fit,0,normal,0.0011201916
+chewinggum/Data/Images/Normal/020.JPG,fit,0,normal,0.05500212
+chewinggum/Data/Images/Normal/057.JPG,fit,0,normal,0.003291718
+chewinggum/Data/Images/Normal/388.JPG,fit,0,normal,0.0019487566
+chewinggum/Data/Images/Normal/219.JPG,fit,0,normal,0.014725002
+chewinggum/Data/Images/Normal/019.JPG,fit,0,normal,0.005454813
+chewinggum/Data/Images/Normal/294.JPG,fit,0,normal,0.0026327155
+chewinggum/Data/Images/Normal/166.JPG,val,0,normal,0.007993597
+chewinggum/Data/Images/Normal/167.JPG,fit,0,normal,0.0070112674
+chewinggum/Data/Images/Normal/497.JPG,val,0,normal,0.0093747545
+chewinggum/Data/Images/Normal/037.JPG,fit,0,normal,0.004905059
+chewinggum/Data/Images/Normal/387.JPG,fit,0,normal,0.008046159
+chewinggum/Data/Images/Normal/335.JPG,fit,0,normal,0.01493359
+chewinggum/Data/Images/Normal/104.JPG,fit,0,normal,0.0033306628
+chewinggum/Data/Images/Normal/181.JPG,fit,0,normal,0.0021063867
+chewinggum/Data/Images/Normal/274.JPG,fit,0,normal,0.022773536
+chewinggum/Data/Images/Normal/437.JPG,fit,0,normal,0.0049776267
+chewinggum/Data/Images/Normal/141.JPG,fit,0,normal,0.011308315
+chewinggum/Data/Images/Normal/306.JPG,val,0,normal,0.0042928467
+chewinggum/Data/Images/Normal/179.JPG,fit,0,normal,0.0014718019
+chewinggum/Data/Images/Normal/125.JPG,fit,0,normal,0.0066079637
+chewinggum/Data/Images/Normal/154.JPG,fit,0,normal,0.003757141
+chewinggum/Data/Images/Normal/183.JPG,fit,0,normal,0.0051025385
+chewinggum/Data/Images/Normal/334.JPG,fit,0,normal,0.011983474
+chewinggum/Data/Images/Normal/029.JPG,val,0,normal,0.007170484
+chewinggum/Data/Images/Normal/386.JPG,fit,0,normal,0.011248166
+chewinggum/Data/Images/Normal/355.JPG,fit,0,normal,0.005400857
+chewinggum/Data/Images/Normal/308.JPG,val,0,normal,0.0024752568
+chewinggum/Data/Images/Normal/065.JPG,fit,0,normal,0.022113295
+chewinggum/Data/Images/Normal/238.JPG,fit,0,normal,0.0016381704
+chewinggum/Data/Images/Normal/153.JPG,fit,0,normal,0.004135594
+chewinggum/Data/Images/Normal/304.JPG,fit,0,normal,0.0023188828
+chewinggum/Data/Images/Normal/193.JPG,val,0,normal,0.051944897
+chewinggum/Data/Images/Normal/489.JPG,fit,0,normal,0.005405851
+chewinggum/Data/Images/Normal/310.JPG,fit,0,normal,0.018683292
+chewinggum/Data/Images/Normal/316.JPG,fit,0,normal,0.0038246817
+chewinggum/Data/Images/Normal/233.JPG,fit,0,normal,0.0038836522
+chewinggum/Data/Images/Normal/290.JPG,fit,0,normal,0.006770151
+chewinggum/Data/Images/Normal/021.JPG,fit,0,normal,0.003601075
+chewinggum/Data/Images/Normal/358.JPG,fit,0,normal,0.0045955125
+chewinggum/Data/Images/Normal/318.JPG,fit,0,normal,0.016844828
+chewinggum/Data/Images/Normal/495.JPG,fit,0,normal,0.016150197
+chewinggum/Data/Images/Normal/443.JPG,fit,0,normal,0.002529311
+chewinggum/Data/Images/Normal/409.JPG,fit,0,normal,0.014596591
+chewinggum/Data/Images/Normal/473.JPG,fit,0,normal,0.0050978637
+chewinggum/Data/Images/Normal/289.JPG,val,0,normal,0.035611283
+chewinggum/Data/Images/Normal/236.JPG,val,0,normal,0.07301746
+chewinggum/Data/Images/Normal/140.JPG,val,0,normal,0.011175217
+chewinggum/Data/Images/Normal/419.JPG,fit,0,normal,0.002270797
+chewinggum/Data/Images/Normal/342.JPG,val,0,normal,0.0055305264
+chewinggum/Data/Images/Normal/365.JPG,fit,0,normal,0.016473074
+chewinggum/Data/Images/Normal/502.JPG,fit,0,normal,0.0031871872
+chewinggum/Data/Images/Normal/054.JPG,fit,0,normal,0.0046885
+chewinggum/Data/Images/Normal/109.JPG,fit,0,normal,0.0018808831
+chewinggum/Data/Images/Normal/416.JPG,fit,0,normal,0.010961562
+chewinggum/Data/Images/Normal/034.JPG,fit,0,normal,0.0040961225
+chewinggum/Data/Images/Normal/247.JPG,fit,0,normal,0.0055519543
+chewinggum/Data/Images/Normal/407.JPG,fit,0,normal,0.0024984267
+chewinggum/Data/Images/Normal/223.JPG,fit,0,normal,0.0020590061
+chewinggum/Data/Images/Normal/485.JPG,fit,0,normal,0.008578872
+chewinggum/Data/Images/Normal/366.JPG,fit,0,normal,0.01189558
+chewinggum/Data/Images/Normal/072.JPG,fit,0,normal,0.0055770185
+chewinggum/Data/Images/Normal/420.JPG,fit,0,normal,0.0019019608
+chewinggum/Data/Images/Normal/373.JPG,val,0,normal,0.014649476
+chewinggum/Data/Images/Normal/450.JPG,fit,0,normal,0.026928036
+chewinggum/Data/Images/Normal/460.JPG,fit,0,normal,0.0014168891
+chewinggum/Data/Images/Normal/357.JPG,fit,0,normal,0.010209488
+chewinggum/Data/Images/Normal/435.JPG,fit,0,normal,0.019623533
+chewinggum/Data/Images/Normal/075.JPG,fit,0,normal,0.0053949505
+chewinggum/Data/Images/Normal/099.JPG,fit,0,normal,0.004523074
+chewinggum/Data/Images/Normal/426.JPG,fit,0,normal,0.007736439
+chewinggum/Data/Images/Normal/026.JPG,fit,0,normal,0.0033199526
+chewinggum/Data/Images/Normal/126.JPG,val,0,normal,0.0025835864
+chewinggum/Data/Images/Normal/049.JPG,fit,0,normal,0.002888607
+chewinggum/Data/Images/Normal/239.JPG,fit,0,normal,0.0025074019
+chewinggum/Data/Images/Normal/456.JPG,fit,0,normal,0.015372636
+chewinggum/Data/Images/Normal/172.JPG,fit,0,normal,0.02728781
+chewinggum/Data/Images/Normal/146.JPG,fit,0,normal,0.014553958
+chewinggum/Data/Images/Normal/468.JPG,fit,0,normal,0.0068798796
+chewinggum/Data/Images/Normal/025.JPG,fit,0,normal,0.00544097
+chewinggum/Data/Images/Normal/404.JPG,fit,0,normal,0.008012487
+chewinggum/Data/Images/Normal/500.JPG,fit,0,normal,0.010899648
+chewinggum/Data/Images/Normal/483.JPG,fit,0,normal,0.06245073
+chewinggum/Data/Images/Normal/252.JPG,fit,0,normal,0.0062451228
+chewinggum/Data/Images/Normal/469.JPG,fit,0,normal,0.010823598
+chewinggum/Data/Images/Normal/399.JPG,fit,0,normal,0.014751307
+chewinggum/Data/Images/Normal/362.JPG,fit,0,normal,0.0028139385
+chewinggum/Data/Images/Normal/481.JPG,fit,0,normal,0.016036287
+chewinggum/Data/Images/Normal/408.JPG,fit,0,normal,0.019838875
+chewinggum/Data/Images/Normal/222.JPG,fit,0,normal,0.0028485698
+chewinggum/Data/Images/Normal/341.JPG,fit,0,normal,0.007912489
+chewinggum/Data/Images/Normal/043.JPG,fit,0,normal,0.002360679
+chewinggum/Data/Images/Normal/327.JPG,fit,0,normal,0.0074274205
+chewinggum/Data/Images/Normal/417.JPG,val,0,normal,0.019317122
+chewinggum/Data/Images/Normal/268.JPG,fit,0,normal,0.01290755
+chewinggum/Data/Images/Normal/285.JPG,fit,0,normal,0.00969266
+chewinggum/Data/Images/Normal/209.JPG,fit,0,normal,0.04310852
+chewinggum/Data/Images/Normal/429.JPG,fit,0,normal,0.00231636
+chewinggum/Data/Images/Normal/278.JPG,fit,0,normal,0.013464379
+chewinggum/Data/Images/Normal/217.JPG,val,0,normal,0.034124117
+chewinggum/Data/Images/Normal/395.JPG,fit,0,normal,0.0023018727
+chewinggum/Data/Images/Normal/312.JPG,val,0,normal,0.0047416636
+chewinggum/Data/Images/Normal/475.JPG,fit,0,normal,0.030463625
+chewinggum/Data/Images/Normal/033.JPG,fit,0,normal,0.0030058504
+chewinggum/Data/Images/Normal/393.JPG,fit,0,normal,0.014169536
+chewinggum/Data/Images/Normal/144.JPG,fit,0,normal,0.0035994758
+chewinggum/Data/Images/Normal/106.JPG,fit,0,normal,0.0021315464
+chewinggum/Data/Images/Normal/040.JPG,fit,0,normal,0.0012064168
+chewinggum/Data/Images/Normal/190.JPG,fit,0,normal,0.005874348
+chewinggum/Data/Images/Normal/076.JPG,fit,0,normal,0.004207573
+chewinggum/Data/Images/Normal/384.JPG,val,0,normal,0.0061489637
+chewinggum/Data/Images/Normal/330.JPG,fit,0,normal,0.010824727
+chewinggum/Data/Images/Normal/079.JPG,fit,0,normal,0.0035054751
+chewinggum/Data/Images/Normal/039.JPG,fit,0,normal,0.0038237642
+chewinggum/Data/Images/Normal/317.JPG,fit,0,normal,0.0075566187
+chewinggum/Data/Images/Normal/156.JPG,val,0,normal,0.0040696664
+chewinggum/Data/Images/Normal/024.JPG,fit,0,normal,0.008943629
+chewinggum/Data/Images/Normal/108.JPG,fit,0,normal,0.00956014
+chewinggum/Data/Images/Normal/064.JPG,fit,0,normal,0.01084029
+chewinggum/Data/Images/Normal/152.JPG,fit,0,normal,0.0028721837
+chewinggum/Data/Images/Normal/030.JPG,fit,0,normal,0.004777049
+chewinggum/Data/Images/Normal/271.JPG,fit,0,normal,0.02351308
+chewinggum/Data/Images/Normal/378.JPG,fit,0,normal,0.01546338
+chewinggum/Data/Images/Normal/202.JPG,fit,0,normal,0.005031378
+chewinggum/Data/Images/Normal/385.JPG,fit,0,normal,0.0032189207
+chewinggum/Data/Images/Normal/114.JPG,fit,0,normal,0.003804505
+chewinggum/Data/Images/Normal/492.JPG,fit,0,normal,0.0023493012
+chewinggum/Data/Images/Normal/264.JPG,fit,0,normal,0.014161863
+chewinggum/Data/Images/Normal/442.JPG,val,0,normal,0.0327124
+chewinggum/Data/Images/Normal/349.JPG,fit,0,normal,0.018016981
+chewinggum/Data/Images/Normal/421.JPG,fit,0,normal,0.004203547
+chewinggum/Data/Images/Normal/474.JPG,fit,0,normal,0.0051873056
+chewinggum/Data/Images/Normal/082.JPG,fit,0,normal,0.0013157981
+chewinggum/Data/Images/Normal/018.JPG,fit,0,normal,0.053529162
+chewinggum/Data/Images/Normal/074.JPG,val,0,normal,0.007875965
+chewinggum/Data/Images/Normal/203.JPG,fit,0,normal,0.0056565953
+chewinggum/Data/Images/Normal/009.JPG,fit,0,normal,0.012049261
+chewinggum/Data/Images/Normal/115.JPG,fit,0,normal,0.0029028126
+chewinggum/Data/Images/Normal/010.JPG,fit,0,normal,0.0017117375
+chewinggum/Data/Images/Normal/480.JPG,fit,0,normal,0.029237235
+chewinggum/Data/Images/Normal/487.JPG,fit,0,normal,0.016909562
+chewinggum/Data/Images/Normal/261.JPG,fit,0,normal,0.0061651343
+chewinggum/Data/Images/Normal/129.JPG,fit,0,normal,0.003082152
+chewinggum/Data/Images/Normal/477.JPG,fit,0,normal,0.010617881
+chewinggum/Data/Images/Normal/132.JPG,fit,0,normal,0.0062171905
+chewinggum/Data/Images/Normal/096.JPG,fit,0,normal,0.020018674
+chewinggum/Data/Images/Normal/215.JPG,fit,0,normal,0.0013600898
+chewinggum/Data/Images/Normal/175.JPG,val,0,normal,0.0033132366
+chewinggum/Data/Images/Normal/197.JPG,fit,0,normal,0.03821969
+chewinggum/Data/Images/Normal/159.JPG,fit,0,normal,0.0025396526
+chewinggum/Data/Images/Normal/012.JPG,fit,0,normal,0.007027759
+chewinggum/Data/Images/Normal/058.JPG,fit,0,normal,0.0018365041
+chewinggum/Data/Images/Normal/242.JPG,fit,0,normal,0.020669628
+chewinggum/Data/Images/Normal/254.JPG,fit,0,normal,0.008036179
+chewinggum/Data/Images/Normal/164.JPG,val,0,normal,0.02463718
+chewinggum/Data/Images/Normal/232.JPG,fit,0,normal,0.002630918
+chewinggum/Data/Images/Normal/150.JPG,fit,0,normal,0.014316951
+chewinggum/Data/Images/Normal/139.JPG,fit,0,normal,0.0026334368
+chewinggum/Data/Images/Normal/374.JPG,val,0,normal,0.0049290177
+chewinggum/Data/Images/Normal/452.JPG,val,0,normal,0.0056878887
+chewinggum/Data/Images/Anomaly/053.JPG,fit,1,"chunk of gum missing,small cracks",0.9953478
+chewinggum/Data/Images/Anomaly/037.JPG,fit,1,corner missing,0.97028774
+chewinggum/Data/Images/Anomaly/065.JPG,fit,1,"corner missing,scratches",0.996271
+chewinggum/Data/Images/Anomaly/051.JPG,fit,1,"chunk of gum missing,small cracks",0.994162
+chewinggum/Data/Images/Anomaly/004.JPG,fit,1,"chunk of gum missing,small cracks",0.9938128
+chewinggum/Data/Images/Anomaly/020.JPG,fit,1,chunk of gum missing,0.98740226
+chewinggum/Data/Images/Anomaly/038.JPG,fit,1,"corner missing,small cracks",0.97499543
+chewinggum/Data/Images/Anomaly/009.JPG,fit,1,"chunk of gum missing,small cracks",0.99709845
+chewinggum/Data/Images/Anomaly/010.JPG,fit,1,"chunk of gum missing,small cracks",0.99193746
+chewinggum/Data/Images/Anomaly/081.JPG,fit,1,"scratches,similar colour spot",0.9831745
+chewinggum/Data/Images/Anomaly/044.JPG,fit,1,"chunk of gum missing,corner missing",0.9966223
+chewinggum/Data/Images/Anomaly/036.JPG,fit,1,corner missing,0.9842666
+chewinggum/Data/Images/Anomaly/084.JPG,fit,1,similar colour spot,0.99468
+chewinggum/Data/Images/Anomaly/050.JPG,fit,1,chunk of gum missing,0.99686867
+chewinggum/Data/Images/Anomaly/096.JPG,fit,1,similar colour spot,0.974116
+chewinggum/Data/Images/Anomaly/090.JPG,fit,1,similar colour spot,0.99339384
+chewinggum/Data/Images/Anomaly/066.JPG,fit,1,scratches,0.9768571
+chewinggum/Data/Images/Anomaly/016.JPG,fit,1,chunk of gum missing,0.98824733
+chewinggum/Data/Images/Anomaly/080.JPG,fit,1,"corner missing,similar colour spot,small cracks",0.99379516
+chewinggum/Data/Images/Anomaly/033.JPG,fit,1,corner missing,0.9687955
+chewinggum/Data/Images/Anomaly/024.JPG,val,1,chunk of gum missing,0.39139235
+chewinggum/Data/Images/Anomaly/052.JPG,fit,1,chunk of gum missing,0.9944013
+chewinggum/Data/Images/Anomaly/091.JPG,fit,1,"corner missing,similar colour spot",0.9793832
+chewinggum/Data/Images/Anomaly/099.JPG,fit,1,similar colour spot,0.98840326
+chewinggum/Data/Images/Anomaly/064.JPG,fit,1,"chunk of gum missing,small cracks",0.9938305
+chewinggum/Data/Images/Anomaly/005.JPG,fit,1,corner missing,0.9910937
+chewinggum/Data/Images/Anomaly/058.JPG,val,1,chunk of gum missing,0.86422265
+chewinggum/Data/Images/Anomaly/076.JPG,val,1,similar colour spot,0.17543323
+chewinggum/Data/Images/Anomaly/039.JPG,fit,1,corner missing,0.98341423
+chewinggum/Data/Images/Anomaly/079.JPG,val,1,similar colour spot,0.38718277
+chewinggum/Data/Images/Anomaly/023.JPG,fit,1,chunk of gum missing,0.9854834
+chewinggum/Data/Images/Anomaly/094.JPG,fit,1,similar colour spot,0.9906262
+chewinggum/Data/Images/Anomaly/030.JPG,val,1,"chunk of gum missing,corner missing",0.67161924
+chewinggum/Data/Images/Anomaly/073.JPG,val,1,scratches,0.33518228
+chewinggum/Data/Images/Anomaly/025.JPG,fit,1,corner missing,0.98127824
+chewinggum/Data/Images/Anomaly/047.JPG,fit,1,chunk of gum missing,0.9968245
+chewinggum/Data/Images/Anomaly/031.JPG,fit,1,corner missing,0.98353106
+chewinggum/Data/Images/Anomaly/045.JPG,fit,1,"chunk of gum missing,corner missing",0.9975867
+chewinggum/Data/Images/Anomaly/019.JPG,fit,1,"chunk of gum missing,corner missing,small cracks",0.995915
+chewinggum/Data/Images/Anomaly/087.JPG,fit,1,similar colour spot,0.994072
+chewinggum/Data/Images/Anomaly/042.JPG,fit,1,"chunk of gum missing,corner missing",0.9911308
+chewinggum/Data/Images/Anomaly/068.JPG,fit,1,scratches,0.989664
+chewinggum/Data/Images/Anomaly/095.JPG,fit,1,similar colour spot,0.982825
+chewinggum/Data/Images/Anomaly/021.JPG,fit,1,"chunk of gum missing,corner missing,small cracks",0.9947429
+chewinggum/Data/Images/Anomaly/007.JPG,fit,1,"chunk of gum missing,corner missing,small cracks",0.995034
+chewinggum/Data/Images/Anomaly/067.JPG,fit,1,scratches,0.9832213
+chewinggum/Data/Images/Anomaly/046.JPG,val,1,"chunk of gum missing,corner missing",0.99104136
+chewinggum/Data/Images/Anomaly/082.JPG,fit,1,similar colour spot,0.9960193
+chewinggum/Data/Images/Anomaly/011.JPG,fit,1,"chunk of gum missing,corner missing,small cracks",0.9922725
+chewinggum/Data/Images/Anomaly/006.JPG,fit,1,"chunk of gum missing,small cracks",0.9962657
+chewinggum/Data/Images/Anomaly/041.JPG,fit,1,"chunk of gum missing,corner missing",0.9967998
+chewinggum/Data/Images/Anomaly/086.JPG,fit,1,"corner missing,similar colour spot",0.98419696
+chewinggum/Data/Images/Anomaly/088.JPG,fit,1,similar colour spot,0.99239606
+chewinggum/Data/Images/Anomaly/070.JPG,fit,1,scratches,0.9837945
+chewinggum/Data/Images/Anomaly/018.JPG,val,1,"chunk of gum missing,small cracks",0.85075605
+chewinggum/Data/Images/Anomaly/078.JPG,fit,1,similar colour spot,0.9885387
+chewinggum/Data/Images/Anomaly/071.JPG,fit,1,scratches,0.9786941
+chewinggum/Data/Images/Anomaly/059.JPG,fit,1,"chunk of gum missing,scratches",0.9966786
+chewinggum/Data/Images/Anomaly/043.JPG,fit,1,chunk of gum missing,0.9908897
+chewinggum/Data/Images/Anomaly/061.JPG,val,1,"chunk of gum missing,small cracks",0.7389658
+chewinggum/Data/Images/Normal/490.JPG,test,0,normal,0.20838103
+chewinggum/Data/Images/Normal/081.JPG,test,0,normal,0.005400867
+chewinggum/Data/Images/Normal/085.JPG,test,0,normal,0.0063498453
+chewinggum/Data/Images/Normal/035.JPG,test,0,normal,0.01064719
+chewinggum/Data/Images/Normal/439.JPG,test,0,normal,0.029913967
+chewinggum/Data/Images/Normal/424.JPG,test,0,normal,0.0043930057
+chewinggum/Data/Images/Normal/094.JPG,test,0,normal,0.002738865
+chewinggum/Data/Images/Normal/056.JPG,test,0,normal,0.002042691
+chewinggum/Data/Images/Normal/381.JPG,test,0,normal,0.037678484
+chewinggum/Data/Images/Normal/127.JPG,test,0,normal,0.0068744216
+chewinggum/Data/Images/Normal/143.JPG,test,0,normal,0.004305788
+chewinggum/Data/Images/Normal/007.JPG,test,0,normal,0.020395873
+chewinggum/Data/Images/Normal/231.JPG,test,0,normal,0.0067630024
+chewinggum/Data/Images/Normal/008.JPG,test,0,normal,0.00608529
+chewinggum/Data/Images/Normal/042.JPG,test,0,normal,0.0050578597
+chewinggum/Data/Images/Normal/036.JPG,test,0,normal,0.002656807
+chewinggum/Data/Images/Normal/016.JPG,test,0,normal,0.00944934
+chewinggum/Data/Images/Normal/496.JPG,test,0,normal,0.120549835
+chewinggum/Data/Images/Normal/282.JPG,test,0,normal,0.0050972668
+chewinggum/Data/Images/Normal/046.JPG,test,0,normal,0.0022385248
+chewinggum/Data/Images/Normal/092.JPG,test,0,normal,0.011763482
+chewinggum/Data/Images/Normal/299.JPG,test,0,normal,0.012051719
+chewinggum/Data/Images/Normal/281.JPG,test,0,normal,0.050138973
+chewinggum/Data/Images/Normal/090.JPG,test,0,normal,0.0028107907
+chewinggum/Data/Images/Normal/325.JPG,test,0,normal,0.2900629
+chewinggum/Data/Images/Normal/470.JPG,test,0,normal,0.005410468
+chewinggum/Data/Images/Normal/453.JPG,test,0,normal,0.0048052194
+chewinggum/Data/Images/Normal/307.JPG,test,0,normal,0.02939904
+chewinggum/Data/Images/Normal/234.JPG,test,0,normal,0.012160326
+chewinggum/Data/Images/Normal/169.JPG,test,0,normal,0.05055184
+chewinggum/Data/Images/Normal/313.JPG,test,0,normal,0.11502208
+chewinggum/Data/Images/Normal/319.JPG,test,0,normal,0.0039506666
+chewinggum/Data/Images/Normal/425.JPG,test,0,normal,0.009041484
+chewinggum/Data/Images/Normal/275.JPG,test,0,normal,0.017146902
+chewinggum/Data/Images/Normal/000.JPG,test,0,normal,0.006275922
+chewinggum/Data/Images/Normal/177.JPG,test,0,normal,0.0075425636
+chewinggum/Data/Images/Normal/406.JPG,test,0,normal,0.7477784
+chewinggum/Data/Images/Normal/182.JPG,test,0,normal,0.0017272416
+chewinggum/Data/Images/Normal/248.JPG,test,0,normal,0.008794371
+chewinggum/Data/Images/Normal/211.JPG,test,0,normal,0.10455795
+chewinggum/Data/Images/Normal/414.JPG,test,0,normal,0.009765917
+chewinggum/Data/Images/Normal/430.JPG,test,0,normal,0.005334039
+chewinggum/Data/Images/Normal/447.JPG,test,0,normal,0.023717029
+chewinggum/Data/Images/Normal/501.JPG,test,0,normal,0.00865098
+chewinggum/Data/Images/Normal/186.JPG,test,0,normal,0.0070604277
+chewinggum/Data/Images/Normal/246.JPG,test,0,normal,0.008815458
+chewinggum/Data/Images/Normal/028.JPG,test,0,normal,0.0061728493
+chewinggum/Data/Images/Normal/218.JPG,test,0,normal,0.005925907
+chewinggum/Data/Images/Normal/105.JPG,test,0,normal,0.0017676607
+chewinggum/Data/Images/Normal/287.JPG,test,0,normal,0.0062383143
+chewinggum/Data/Images/Normal/265.JPG,test,0,normal,0.24087603
+chewinggum/Data/Images/Normal/066.JPG,test,0,normal,0.0039610662
+chewinggum/Data/Images/Normal/262.JPG,test,0,normal,0.0043787844
+chewinggum/Data/Images/Normal/196.JPG,test,0,normal,0.002699937
+chewinggum/Data/Images/Normal/002.JPG,test,0,normal,0.0030814353
+chewinggum/Data/Images/Normal/479.JPG,test,0,normal,0.10845039
+chewinggum/Data/Images/Normal/368.JPG,test,0,normal,0.0061281463
+chewinggum/Data/Images/Normal/337.JPG,test,0,normal,0.13132283
+chewinggum/Data/Images/Normal/137.JPG,test,0,normal,0.0022572319
+chewinggum/Data/Images/Normal/440.JPG,test,0,normal,0.040547438
+chewinggum/Data/Images/Normal/180.JPG,test,0,normal,0.007731733
+chewinggum/Data/Images/Normal/295.JPG,test,0,normal,0.026961498
+chewinggum/Data/Images/Normal/445.JPG,test,0,normal,0.23926708
+chewinggum/Data/Images/Normal/263.JPG,test,0,normal,0.015056673
+chewinggum/Data/Images/Normal/207.JPG,test,0,normal,0.0054613617
+chewinggum/Data/Images/Normal/444.JPG,test,0,normal,0.010756076
+chewinggum/Data/Images/Normal/402.JPG,test,0,normal,0.003031159
+chewinggum/Data/Images/Normal/276.JPG,test,0,normal,0.0021534048
+chewinggum/Data/Images/Normal/102.JPG,test,0,normal,0.021156764
+chewinggum/Data/Images/Normal/006.JPG,test,0,normal,0.0045864973
+chewinggum/Data/Images/Normal/116.JPG,test,0,normal,0.016256774
+chewinggum/Data/Images/Normal/257.JPG,test,0,normal,0.064950034
+chewinggum/Data/Images/Normal/086.JPG,test,0,normal,0.011957369
+chewinggum/Data/Images/Normal/087.JPG,test,0,normal,0.008294332
+chewinggum/Data/Images/Normal/331.JPG,test,0,normal,0.007289813
+chewinggum/Data/Images/Normal/441.JPG,test,0,normal,0.0040738815
+chewinggum/Data/Images/Normal/296.JPG,test,0,normal,0.002861893
+chewinggum/Data/Images/Normal/303.JPG,test,0,normal,0.003520371
+chewinggum/Data/Images/Normal/314.JPG,test,0,normal,0.051384114
+chewinggum/Data/Images/Normal/360.JPG,test,0,normal,0.06015191
+chewinggum/Data/Images/Normal/157.JPG,test,0,normal,0.036643542
+chewinggum/Data/Images/Normal/022.JPG,test,0,normal,0.002467038
+chewinggum/Data/Images/Normal/240.JPG,test,0,normal,0.13350055
+chewinggum/Data/Images/Normal/465.JPG,test,0,normal,0.013006832
+chewinggum/Data/Images/Normal/375.JPG,test,0,normal,0.012987759
+chewinggum/Data/Images/Normal/250.JPG,test,0,normal,0.0019596384
+chewinggum/Data/Images/Normal/189.JPG,test,0,normal,0.007877963
+chewinggum/Data/Images/Normal/413.JPG,test,0,normal,0.0039813244
+chewinggum/Data/Images/Normal/266.JPG,test,0,normal,0.025823107
+chewinggum/Data/Images/Normal/083.JPG,test,0,normal,0.0025893126
+chewinggum/Data/Images/Normal/055.JPG,test,0,normal,0.0018088106
+chewinggum/Data/Images/Normal/260.JPG,test,0,normal,0.0032361445
+chewinggum/Data/Images/Normal/339.JPG,test,0,normal,0.023341516
+chewinggum/Data/Images/Normal/449.JPG,test,0,normal,0.0037394396
+chewinggum/Data/Images/Normal/044.JPG,test,0,normal,0.11615928
+chewinggum/Data/Images/Normal/191.JPG,test,0,normal,0.010637756
+chewinggum/Data/Images/Normal/377.JPG,test,0,normal,0.029926812
+chewinggum/Data/Images/Normal/345.JPG,test,0,normal,0.006188232
+chewinggum/Data/Images/Normal/397.JPG,test,0,normal,0.0071829017
+chewinggum/Data/Images/Normal/359.JPG,test,0,normal,0.038151354
+chewinggum/Data/Images/Normal/280.JPG,test,0,normal,0.007257389
+chewinggum/Data/Images/Normal/187.JPG,test,0,normal,0.0023502961
+chewinggum/Data/Images/Normal/088.JPG,test,0,normal,0.0154075
+chewinggum/Data/Images/Normal/340.JPG,test,0,normal,0.024442786
+chewinggum/Data/Images/Normal/212.JPG,test,0,normal,0.0030208302
+chewinggum/Data/Images/Normal/206.JPG,test,0,normal,0.0017987062
+chewinggum/Data/Images/Normal/482.JPG,test,0,normal,0.017527727
+chewinggum/Data/Images/Normal/124.JPG,test,0,normal,0.0062781433
+chewinggum/Data/Images/Normal/245.JPG,test,0,normal,0.0012939181
+chewinggum/Data/Images/Normal/017.JPG,test,0,normal,0.004476777
+chewinggum/Data/Images/Normal/301.JPG,test,0,normal,0.004101625
+chewinggum/Data/Images/Normal/201.JPG,test,0,normal,0.040531307
+chewinggum/Data/Images/Normal/258.JPG,test,0,normal,0.003548253
+chewinggum/Data/Images/Normal/255.JPG,test,0,normal,0.0029734008
+chewinggum/Data/Images/Normal/300.JPG,test,0,normal,0.11329304
+chewinggum/Data/Images/Normal/145.JPG,test,0,normal,0.06575128
+chewinggum/Data/Images/Normal/155.JPG,test,0,normal,0.0042533204
+chewinggum/Data/Images/Normal/097.JPG,test,0,normal,0.002065077
+chewinggum/Data/Images/Normal/343.JPG,test,0,normal,0.12882084
+chewinggum/Data/Images/Normal/259.JPG,test,0,normal,0.0028987331
+chewinggum/Data/Images/Normal/455.JPG,test,0,normal,0.029552912
+chewinggum/Data/Images/Normal/256.JPG,test,0,normal,0.041849386
+chewinggum/Data/Images/Normal/364.JPG,test,0,normal,0.64678794
+chewinggum/Data/Images/Normal/472.JPG,test,0,normal,0.041172594
+chewinggum/Data/Images/Normal/170.JPG,test,0,normal,0.0069984915
+chewinggum/Data/Images/Normal/380.JPG,test,0,normal,0.0033481407
+chewinggum/Data/Images/Normal/061.JPG,test,0,normal,0.0113211805
+chewinggum/Data/Images/Normal/151.JPG,test,0,normal,0.016797557
+chewinggum/Data/Images/Normal/370.JPG,test,0,normal,0.0016553891
+chewinggum/Data/Images/Normal/322.JPG,test,0,normal,0.0110378
+chewinggum/Data/Images/Normal/095.JPG,test,0,normal,0.0036951993
+chewinggum/Data/Images/Normal/051.JPG,test,0,normal,0.0019241788
+chewinggum/Data/Images/Normal/328.JPG,test,0,normal,0.014630436
+chewinggum/Data/Images/Normal/284.JPG,test,0,normal,0.0023335668
+chewinggum/Data/Images/Normal/428.JPG,test,0,normal,0.020696387
+chewinggum/Data/Images/Normal/213.JPG,test,0,normal,0.005082597
+chewinggum/Data/Images/Normal/464.JPG,test,0,normal,0.014337744
+chewinggum/Data/Images/Normal/148.JPG,test,0,normal,0.0037005942
+chewinggum/Data/Images/Normal/235.JPG,test,0,normal,0.022935456
+chewinggum/Data/Images/Normal/493.JPG,test,0,normal,0.09658038
+chewinggum/Data/Images/Normal/112.JPG,test,0,normal,0.0031960024
+chewinggum/Data/Images/Normal/346.JPG,test,0,normal,0.052483283
+chewinggum/Data/Images/Normal/118.JPG,test,0,normal,0.0079725925
+chewinggum/Data/Images/Normal/176.JPG,test,0,normal,0.013830714
+chewinggum/Data/Images/Normal/119.JPG,test,0,normal,0.12074999
+chewinggum/Data/Images/Normal/283.JPG,test,0,normal,0.026213171
+chewinggum/Data/Images/Normal/494.JPG,test,0,normal,0.05055073
+chewinggum/Data/Images/Normal/224.JPG,test,0,normal,0.005556047
+chewinggum/Data/Images/Normal/498.JPG,test,0,normal,0.035470285
+chewinggum/Data/Images/Normal/113.JPG,test,0,normal,0.0019671968
+chewinggum/Data/Images/Normal/270.JPG,test,0,normal,0.46128714
+chewinggum/Data/Images/Normal/484.JPG,test,0,normal,0.0051721428
+chewinggum/Data/Images/Normal/371.JPG,test,0,normal,0.006997428
+chewinggum/Data/Images/Normal/216.JPG,test,0,normal,0.012083855
+chewinggum/Data/Images/Normal/110.JPG,test,0,normal,0.008894899
+chewinggum/Data/Images/Normal/351.JPG,test,0,normal,0.0018338889
+chewinggum/Data/Images/Normal/195.JPG,test,0,normal,0.0022180069
+chewinggum/Data/Images/Normal/451.JPG,test,0,normal,0.039432008
+chewinggum/Data/Images/Normal/004.JPG,test,0,normal,0.0022287925
+chewinggum/Data/Images/Normal/277.JPG,test,0,normal,0.0034655735
+chewinggum/Data/Images/Normal/332.JPG,test,0,normal,0.0057465783
+chewinggum/Data/Images/Normal/013.JPG,test,0,normal,0.021166435
+chewinggum/Data/Images/Normal/011.JPG,test,0,normal,0.0053265435
+chewinggum/Data/Images/Normal/015.JPG,test,0,normal,0.0018127736
+chewinggum/Data/Images/Normal/162.JPG,test,0,normal,0.42463154
+chewinggum/Data/Images/Normal/461.JPG,test,0,normal,0.14599352
+chewinggum/Data/Images/Normal/052.JPG,test,0,normal,0.0035591507
+chewinggum/Data/Images/Normal/302.JPG,test,0,normal,0.010546463
+chewinggum/Data/Images/Normal/117.JPG,test,0,normal,0.0032517295
+chewinggum/Data/Images/Normal/499.JPG,test,0,normal,0.8571566
+chewinggum/Data/Images/Normal/369.JPG,test,0,normal,0.44228643
+chewinggum/Data/Images/Normal/136.JPG,test,0,normal,0.0031289316
+chewinggum/Data/Images/Normal/228.JPG,test,0,normal,0.004686271
+chewinggum/Data/Images/Normal/356.JPG,test,0,normal,0.28735054
+chewinggum/Data/Images/Normal/001.JPG,test,0,normal,0.0062229936
+chewinggum/Data/Images/Normal/392.JPG,test,0,normal,0.0024917035
+chewinggum/Data/Images/Normal/390.JPG,test,0,normal,0.04146221
+chewinggum/Data/Images/Normal/311.JPG,test,0,normal,0.0029316312
+chewinggum/Data/Images/Normal/221.JPG,test,0,normal,0.11332301
+chewinggum/Data/Images/Normal/199.JPG,test,0,normal,0.0009443491
+chewinggum/Data/Images/Normal/427.JPG,test,0,normal,0.022576597
+chewinggum/Data/Images/Normal/457.JPG,test,0,normal,0.013866548
+chewinggum/Data/Images/Normal/014.JPG,test,0,normal,0.0025375579
+chewinggum/Data/Images/Normal/249.JPG,test,0,normal,0.10235811
+chewinggum/Data/Images/Normal/048.JPG,test,0,normal,0.0048893364
+chewinggum/Data/Images/Normal/107.JPG,test,0,normal,0.006170141
+chewinggum/Data/Images/Normal/403.JPG,test,0,normal,0.02682828
+chewinggum/Data/Images/Normal/194.JPG,test,0,normal,0.036177244
+chewinggum/Data/Images/Normal/333.JPG,test,0,normal,0.00607335
+chewinggum/Data/Images/Normal/241.JPG,test,0,normal,0.019360272
+chewinggum/Data/Images/Normal/230.JPG,test,0,normal,0.005818117
+chewinggum/Data/Images/Normal/389.JPG,test,0,normal,0.027358726
+chewinggum/Data/Images/Normal/253.JPG,test,0,normal,0.005699391
+chewinggum/Data/Images/Normal/060.JPG,test,0,normal,0.0031547064
+chewinggum/Data/Images/Normal/130.JPG,test,0,normal,0.0024088614
+chewinggum/Data/Images/Normal/032.JPG,test,0,normal,0.025335226
+chewinggum/Data/Images/Normal/391.JPG,test,0,normal,0.008231772
+chewinggum/Data/Images/Normal/410.JPG,test,0,normal,0.01573855
+chewinggum/Data/Images/Normal/433.JPG,test,0,normal,0.0057240855
+chewinggum/Data/Images/Normal/291.JPG,test,0,normal,0.09362577
+chewinggum/Data/Images/Normal/068.JPG,test,0,normal,0.0034247034
+chewinggum/Data/Images/Anomaly/022.JPG,test,1,"chunk of gum missing,small cracks",0.017635506
+chewinggum/Data/Images/Anomaly/014.JPG,test,1,"chunk of gum missing,small cracks",0.9584356
+chewinggum/Data/Images/Anomaly/035.JPG,test,1,corner missing,0.35314396
+chewinggum/Data/Images/Anomaly/093.JPG,test,1,"scratches,similar colour spot,small cracks",0.9479279
+chewinggum/Data/Images/Anomaly/056.JPG,test,1,chunk of gum missing,0.9916402
+chewinggum/Data/Images/Anomaly/028.JPG,test,1,corner missing,0.027635304
+chewinggum/Data/Images/Anomaly/098.JPG,test,1,similar colour spot,0.01889631
+chewinggum/Data/Images/Anomaly/054.JPG,test,1,chunk of gum missing,0.95311683
+chewinggum/Data/Images/Anomaly/027.JPG,test,1,corner missing,0.97099864
+chewinggum/Data/Images/Anomaly/089.JPG,test,1,similar colour spot,0.028386772
+chewinggum/Data/Images/Anomaly/001.JPG,test,1,"corner missing,small cracks",0.76067245
+chewinggum/Data/Images/Anomaly/069.JPG,test,1,scratches,0.45640206
+chewinggum/Data/Images/Anomaly/074.JPG,test,1,scratches,0.19801357
+chewinggum/Data/Images/Anomaly/002.JPG,test,1,"chunk of gum missing,small cracks",0.11406889
+chewinggum/Data/Images/Anomaly/085.JPG,test,1,"corner missing,similar colour spot",0.0178643
+chewinggum/Data/Images/Anomaly/040.JPG,test,1,chunk of gum missing,0.9750285
+chewinggum/Data/Images/Anomaly/013.JPG,test,1,"chunk of gum missing,small cracks",0.67489034
+chewinggum/Data/Images/Anomaly/075.JPG,test,1,similar colour spot,0.003169293
+chewinggum/Data/Images/Anomaly/029.JPG,test,1,corner missing,0.015422496
+chewinggum/Data/Images/Anomaly/034.JPG,test,1,corner missing,0.38738295
+chewinggum/Data/Images/Anomaly/092.JPG,test,1,similar colour spot,0.0829698
+chewinggum/Data/Images/Anomaly/000.JPG,test,1,"chunk of gum missing,scratches,small cracks",0.22209194
+chewinggum/Data/Images/Anomaly/077.JPG,test,1,similar colour spot,0.4645569
+chewinggum/Data/Images/Anomaly/055.JPG,test,1,"chunk of gum missing,corner missing,small cracks",0.92488956
+chewinggum/Data/Images/Anomaly/049.JPG,test,1,chunk of gum missing,0.9705705
+chewinggum/Data/Images/Anomaly/003.JPG,test,1,"corner missing,small cracks",0.29037294
+chewinggum/Data/Images/Anomaly/062.JPG,test,1,chunk of gum missing,0.6459454
+chewinggum/Data/Images/Anomaly/012.JPG,test,1,"chunk of gum missing,small cracks",0.9494846
+chewinggum/Data/Images/Anomaly/026.JPG,test,1,corner missing,0.06677976
+chewinggum/Data/Images/Anomaly/048.JPG,test,1,chunk of gum missing,0.51191366
+chewinggum/Data/Images/Anomaly/083.JPG,test,1,similar colour spot,0.009278812
+chewinggum/Data/Images/Anomaly/060.JPG,test,1,"chunk of gum missing,corner missing,small cracks",0.9336854
+chewinggum/Data/Images/Anomaly/057.JPG,test,1,"chunk of gum missing,scratches,small cracks",0.86962575
+chewinggum/Data/Images/Anomaly/063.JPG,test,1,"chunk of gum missing,corner missing",0.99155176
+chewinggum/Data/Images/Anomaly/015.JPG,test,1,"chunk of gum missing,small cracks",0.70980483
+chewinggum/Data/Images/Anomaly/032.JPG,test,1,"corner missing,scratches",0.008952488
+chewinggum/Data/Images/Anomaly/008.JPG,test,1,"corner missing,small cracks",0.18507771
+chewinggum/Data/Images/Anomaly/097.JPG,test,1,similar colour spot,0.13399915
+chewinggum/Data/Images/Anomaly/072.JPG,test,1,scratches,0.20644307
+chewinggum/Data/Images/Anomaly/017.JPG,test,1,chunk of gum missing,0.96508527

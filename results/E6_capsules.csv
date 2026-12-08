@@ -1,0 +1,2 @@
+exp,category,auroc,aupr,recall_at_thr,false_alarm_test,threshold,ms_per_image,pixel_auroc,bank_patches
+E6,capsules,0.6502074688796681,0.4260349486114076,0.45,0.0995850622406639,2.255015206336975,13.664835625989499,0.9714059049226049,23983

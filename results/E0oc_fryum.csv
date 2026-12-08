@@ -1,0 +1,2 @@
+exp,category,auroc,aupr,recall_at_thr,false_alarm_test,threshold,ms_per_image
+E0oc,fryum,0.918875,0.6653913689435148,0.75,0.105,44.52418212890625,1.9845409651934707

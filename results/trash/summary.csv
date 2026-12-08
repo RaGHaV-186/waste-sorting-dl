@@ -1,0 +1,7 @@
+exp,accuracy,macro_f1,ms_per_image,recall_Cardboard,recall_Food Organics,recall_Glass,recall_Metal,recall_Miscellaneous Trash,recall_Paper,recall_Plastic,recall_Textile Trash,recall_Vegetation
+T0_classical,0.77,0.758,2.555,0.812,0.903,0.714,0.824,0.527,0.707,0.848,0.458,0.969
+T1_MLP,0.485,0.445,0.045,0.406,0.5,0.524,0.555,0.027,0.44,0.659,0.312,0.723
+T2_SimpleCNN,0.624,0.617,0.945,0.652,0.79,0.651,0.403,0.27,0.693,0.804,0.458,0.877
+T3_SimpleCNN_augmented,0.718,0.718,0.982,0.681,0.855,0.857,0.706,0.514,0.627,0.746,0.604,0.877
+T4_ResNet_frozen,0.811,0.801,2.645,0.768,0.758,0.857,0.874,0.622,0.867,0.812,0.75,0.938
+T5_ResNet_finetuned,0.905,0.905,2.634,0.928,0.952,0.968,0.899,0.797,0.88,0.92,0.792,0.985

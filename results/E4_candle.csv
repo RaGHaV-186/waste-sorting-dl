@@ -1,0 +1,2 @@
+exp,category,auroc,aupr,recall_at_thr,false_alarm_test,threshold,ms_per_image,stopped_epoch
+E4,candle,0.9696875,0.8297561900837318,0.825,0.045,0.5621814,2.2561407572886143,299

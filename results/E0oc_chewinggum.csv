@@ -1,0 +1,2 @@
+exp,category,auroc,aupr,recall_at_thr,false_alarm_test,threshold,ms_per_image
+E0oc,chewinggum,0.9119402985074627,0.6668784075705279,0.775,0.09950248756218906,42.31771469116211,1.6932335810501833

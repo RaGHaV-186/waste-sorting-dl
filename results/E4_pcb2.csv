@@ -1,0 +1,2 @@
+exp,category,auroc,aupr,recall_at_thr,false_alarm_test,threshold,ms_per_image,stopped_epoch
+E4,pcb2,0.9153125,0.7518598353695556,0.7,0.0625,0.50496614,2.0604649563738695,299

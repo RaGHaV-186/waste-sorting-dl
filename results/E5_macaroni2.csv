@@ -1,0 +1,2 @@
+exp,category,auroc,aupr,recall_at_thr,false_alarm_test,threshold,ms_per_image,stopped_epoch
+E5,macaroni2,0.9639375,0.8795172207295605,0.825,0.025,0.4814983,2.935809810032052,10

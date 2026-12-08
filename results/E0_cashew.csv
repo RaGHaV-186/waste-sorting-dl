@@ -1,0 +1,2 @@
+exp,category,auroc,aupr,recall_at_thr,false_alarm_test,threshold,ms_per_image,n_features,best_iteration
+E0,cashew,0.97075,0.8122271405678401,1.0,0.085,0.020487688,1.918980971677229,1372,93

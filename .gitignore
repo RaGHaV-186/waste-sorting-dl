@@ -1,0 +1,9 @@
+data/
+.venv/
+*.npz
+*.tar
+*.tar.xz
+*.zip
+*.log
+__pycache__/
+.DS_Store

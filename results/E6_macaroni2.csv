@@ -1,0 +1,2 @@
+exp,category,auroc,aupr,recall_at_thr,false_alarm_test,threshold,ms_per_image,pixel_auroc,bank_patches
+E6,macaroni2,0.6708125,0.2559518064879952,0.2,0.08,1.8394645392894744,30.44955813173025,0.9617609589833603,39972

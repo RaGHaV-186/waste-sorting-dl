@@ -1,0 +1,2 @@
+exp,category,auroc,aupr,recall_at_thr,false_alarm_test,threshold,ms_per_image
+MV_E0oc,bottle,0.9738095238095238,0.9931991022529869,0.9682539682539683,0.45,45.57554626464844,10.346944980872014
