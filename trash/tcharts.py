@@ -13,8 +13,8 @@ from tmetrics import RESULTS
 plt.rcParams.update({"font.size": 13, "axes.spines.top": False, "axes.spines.right": False})
 GREY, DL = "#9c9c9c", "#1757ac"
 LADDER = [("T1_MLP", "T1\nMLP", "#84b9f3"), ("T2_SimpleCNN", "T2\nSimpleCNN", "#84b9f3"),
-          ("T3_SimpleCNN_augmented", "T3\nSimpleCNN\n+ augmentation", "#84b9f3"),
-          ("T0_classical", "T0\nClassical\n(features+XGBoost)", GREY),
+          ("T3_SimpleCNN_augmented", "T3\nSimpleCNN\n+ augment.", "#84b9f3"),
+          ("T0_classical", "T0\nClassical\nfeatures + XGB", GREY),
           ("T4_ResNet_frozen", "T4\nResNet-18\nfrozen", "#338ced"),
           ("T5_ResNet_finetuned", "T5\nResNet-18\nfine-tuned", DL)]
 
@@ -22,7 +22,7 @@ res = {e: pd.read_csv(RESULTS / f"{e}.csv").iloc[0] for e, _, _ in LADDER
        if (RESULTS / f"{e}.csv").exists()}
 rows = [(lab, res[e]["macro_f1"], c) for e, lab, c in LADDER if e in res]
 
-fig, ax = plt.subplots(figsize=(11, 5.6))
+fig, ax = plt.subplots(figsize=(12, 5.6))
 bars = ax.bar([r[0] for r in rows], [r[1] for r in rows], color=[r[2] for r in rows], width=0.62)
 for b, (_, v, _) in zip(bars, rows):
     ax.text(b.get_x() + b.get_width() / 2, v + 0.015, f"{v:.3f}", ha="center", fontsize=13)
@@ -40,7 +40,7 @@ cls = [c for c in res["T0_classical"].index if c.startswith("recall_")]
 t0 = np.array([res["T0_classical"][c] for c in cls])
 t5 = np.array([res["T5_ResNet_finetuned"][c] for c in cls])
 order = np.argsort(t0)
-names = [cls[i].replace("recall_", "").replace(" Trash", "") for i in order]
+names = [cls[i].replace("recall_", "").replace(" Trash", "").replace("Miscellaneous", "Misc.").replace("Food Organics", "Food") for i in order]
 x, w = np.arange(len(cls)), 0.38
 fig, ax = plt.subplots(figsize=(11, 5.4))
 ax.bar(x - w / 2, t0[order], w, color=GREY, label="T0 classical")

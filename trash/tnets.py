@@ -16,11 +16,12 @@ import torch
 import torch.nn as nn
 from torchvision.models import resnet18, ResNet18_Weights
 
-from tdata import SEED, get_trash, normalize
+from tdata import ROOT, SEED, get_trash, normalize
 from tmetrics import evaluate_save
 from models import MLP, SimpleCNN
 
 DEVICE = "mps" if torch.backends.mps.is_available() else "cpu"
+MODELS = ROOT / "models"
 
 
 def to_batch(X, augment=False, rng=None):
@@ -120,7 +121,9 @@ def run(exp):
     t0 = time.perf_counter()
     probs = predict(model, d["X"])
     ms = (time.perf_counter() - t0) / len(probs) * 1000
+    MODELS.mkdir(exist_ok=True)
     names = {"T1": "T1_MLP", "T2": "T2_SimpleCNN", "T3": "T3_SimpleCNN_augmented", "T4": "T4_ResNet_frozen", "T5": "T5_ResNet_finetuned"}
+    torch.save(model.state_dict(), MODELS / f"{names[exp]}.pt")
     evaluate_save(names[exp], d, probs, ms, {"stopped_epoch": last_epoch})
 
 
